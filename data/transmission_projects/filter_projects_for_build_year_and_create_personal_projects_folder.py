@@ -57,6 +57,30 @@ def create_filtered_transmission_projects(
         print(f"  {folder}")
     print()
 
+    template_dir = base_dir / "template"
+
+    # ---------------------------------------------------------
+    # Read expected columns from template files
+    # ---------------------------------------------------------
+    template_columns = {}
+
+    for filename in file_types:
+
+        template_path = template_dir / filename
+
+        if not template_path.exists():
+            raise FileNotFoundError(
+                f"Template file not found: {template_path}"
+            )
+
+        template_columns[filename] = pd.read_csv(
+            template_path,
+            index_col=0
+        ).columns.tolist()
+
+    # ---------------------------------------------------------
+    # Process each file type
+    # ---------------------------------------------------------
     for filename in file_types:
 
         dfs = []
@@ -71,27 +95,63 @@ def create_filtered_transmission_projects(
             if not filepath.exists():
                 continue
 
-            # Read original first column as index
             df = pd.read_csv(filepath, index_col=0)
 
+            # -----------------------------------------------------
+            # Check columns against template
+            # -----------------------------------------------------
+            expected_columns = template_columns[filename]
+
+            # Add missing columns with default value
+            for col in expected_columns:
+
+                if col not in df.columns:
+
+                    # Default values for missing columns
+                    defaults = {
+                        "num_parallel": 1,
+                    }
+
+                    default_value = defaults.get(col, None)
+
+                    df[col] = default_value
+
+                    print(
+                        f"{filename} | {folder.name}: "
+                        f"Added missing column '{col}' "
+                        f"with default value {default_value}"
+                    )
+
+            # Enforce template column order
+            df = df[expected_columns]
+
+            # -----------------------------------------------------
+            # Check required columns
+            # -----------------------------------------------------
             if "build_year" not in df.columns:
                 raise ValueError(f"'build_year' not found in {filepath}")
 
-            # Make sure required coordinate columns exist
             required_coordinates = ["x0", "y0", "x1", "y1"]
 
-            missing = [col for col in required_coordinates if col not in df.columns]
+            missing = [
+                col for col in required_coordinates
+                if col not in df.columns
+                ]
 
             if missing:
                 raise ValueError(f"Missing coordinate columns {missing} in {filepath}")
 
+            # -----------------------------------------------------
             # Convert relevant columns to numeric
-            df["build_year"] = pd.to_numeric(df["build_year"], errors="coerce")
+            # -----------------------------------------------------
+            df["build_year"] = pd.to_numeric(df["build_year"],errors="coerce")
 
             for col in required_coordinates:
-                df[col] = pd.to_numeric(df[col], errors="coerce")
+                df[col] = pd.to_numeric(df[col],errors="coerce")
 
+            # -----------------------------------------------------
             # Filter by build year
+            # -----------------------------------------------------
             df = df[df["build_year"] <= max_build_year].copy()
 
             if not df.empty:
@@ -101,7 +161,7 @@ def create_filtered_transmission_projects(
                 f"{filename} | {folder.name}: "
                 f"{len(df)} projects with "
                 f"build_year <= {max_build_year}"
-                )
+            )
 
         if not dfs:
             print(f"\n{filename}: no projects found\n")
@@ -247,6 +307,4 @@ def create_filtered_transmission_projects(
 
 
 if __name__ == "__main__":
-    create_filtered_transmission_projects(
-        max_build_year=2030
-    )
+    create_filtered_transmission_projects(max_build_year=2030)
