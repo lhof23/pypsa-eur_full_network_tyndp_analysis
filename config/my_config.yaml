@@ -14,7 +14,7 @@ scenario:
   sector_opts:
     - ""
   planning_horizons:
-    - 2050
+    - 2030
 
 load:
   fixed_year: 2024
@@ -32,8 +32,8 @@ transmission_projects:
     personally_filtered_projects : false
 
   skip: []
-  status:
-    - under_construction
-    - in_permitting
-    - confirmed
+  status: []
+    # - under_construction
+    # - in_permitting
+    # - confirmed
   new_link_capacity: zero

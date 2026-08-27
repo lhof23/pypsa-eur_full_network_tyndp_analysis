@@ -14,6 +14,9 @@ The Excel file is used for project metadata, including route length.
 from pathlib import Path
 import requests
 import pandas as pd
+import geopandas as gpd
+from shapely.geometry import shape
+
 
 
 # ---------------------------------------------------------------------------
@@ -340,25 +343,103 @@ def create_projects(investments, map_df, max_build_year=2030):
         f"  {manual_file}"
     )
 
+    def normalize_longitude(lon):
+        """Convert arbitrary wrapped longitude to [-180, 180]."""
+        return ((lon + 180) % 360) - 180
+
+    def check_project_coordinates(trans):
+        """
+        Check and report suspicious endpoint coordinates for transmission
+        projects.
+
+        Longitudes are normalized to [-180, 180] before checking.
+        """
+
+        problems = []
+
+        for _, row in trans.iterrows():
+
+            c = row["coordinates"]
+
+            if not isinstance(c, list) or len(c) < 2:
+                problems.append({
+                    "investment": row["Investment number"],
+                    "reason": "Invalid geometry",
+                })
+                continue
+
+            try:
+                lon0, lat0 = c[0][:2]
+                lon1, lat1 = c[-1][:2]
+
+                lon0 = normalize_longitude(lon0)
+                lon1 = normalize_longitude(lon1)
+
+            except (TypeError, ValueError):
+                problems.append({
+                    "investment": row["Investment number"],
+                    "reason": "Invalid coordinate values",
+                })
+                continue
+
+            # Latitude is never allowed to wrap
+            if not (-90 <= lat0 <= 90):
+                problems.append({
+                    "investment": row["Investment number"],
+                    "reason": f"Invalid latitude y0={lat0}",
+                })
+
+            if not (-90 <= lat1 <= 90):
+                problems.append({
+                    "investment": row["Investment number"],
+                    "reason": f"Invalid latitude y1={lat1}",
+                })
+
+            # Flag projects with suspiciously large endpoint distance
+            # in degrees. This catches things that aren't just wrapped.
+            if abs(lon1 - lon0) > 20 or abs(lat1 - lat0) > 20:
+                problems.append({
+                    "investment": row["Investment number"],
+                    "reason": "Endpoints geographically far apart",
+                    "x0": lon0,
+                    "y0": lat0,
+                    "x1": lon1,
+                    "y1": lat1,
+                })
+
+        problems = pd.DataFrame(problems)
+
+        if problems.empty:
+            print("\nCoordinate check: ALL PROJECT COORDINATES LOOK PLAUSIBLE.")
+        else:
+            print(
+                f"\nCoordinate check: "
+                f"{len(problems)} suspicious projects found:"
+            )
+            print(problems.to_string(index=False))
+
+        return problems
+
+    check_project_coordinates(trans)
+
     # Keep only automatically processable projects
     trans = trans.loc[valid_coordinates_mask].copy()
 
-    # Extract first and last coordinates
     trans["x0"] = trans["coordinates"].apply(
-        lambda c: c[0][0]
-    )
+        lambda c: normalize_longitude(c[0][0])
+        )
 
     trans["y0"] = trans["coordinates"].apply(
         lambda c: c[0][1]
-    )
+        )
 
     trans["x1"] = trans["coordinates"].apply(
-        lambda c: c[-1][0]
-    )
+        lambda c: normalize_longitude(c[-1][0])
+        )
 
     trans["y1"] = trans["coordinates"].apply(
         lambda c: c[-1][1]
-    )
+        )
 
     # ------------------------------------------------------------------
     # 8. Split AC and DC
@@ -398,7 +479,7 @@ def create_lines_dataframe(trans):
 
     lines["v_nom"] = trans["Nominal voltage (kV) "]
 
-    lines["tags"] = trans["Investment number"].apply(create_project_tags)
+    lines["tags"] = trans["This investment belongs to project number…"].apply(create_project_tags)
 
     lines["x0"] = trans["x0"]
     lines["y0"] = trans["y0"]
@@ -441,7 +522,7 @@ def create_links_dataframe(trans):
 
     links["p_nom"] = trans["Capacity of the investment (MW) "]
 
-    links["tags"] = trans["Investment number"].apply(create_project_tags)
+    links["tags"] = trans["This investment belongs to project number…"].apply(create_project_tags)
 
     links["x0"] = trans["x0"]
     links["y0"] = trans["y0"]
@@ -492,17 +573,17 @@ def save_projects(lines, links, output_dir):
     print(f"\n{links_file}")
     print(f"  {len(links)} links")
 
-def create_project_tags(investment_number):
+def create_project_tags(project_number):
     """
     Create PyPSA-Eur-style tags for a TYNDP 2024 investment.
     """
 
-    investment_number = int(investment_number)
+    project_number = int(project_number)
 
     return (
         f'"""url""=>""https://tyndp2024.entsoe.eu/projects-map/'
-        f'transmission/{investment_number}"", '
-        f'""tyndp2024_invest_id""=>""{investment_number}"""'
+        f'transmission/{project_number}"", '
+        f'""tyndp2024_invest_id""=>""{project_number}"""'
     )
 
 def create_project_status(row):
@@ -577,6 +658,10 @@ def main():
     map_data = download_map()
 
     map_df = create_map_dataframe(map_data)
+
+    # --------------------------------------------------------------
+    # In case you want to plot it
+    # --------------------------------------------------------------
 
     trans_lines, trans_links = create_projects(investments, map_df, max_build_year)
 

@@ -334,10 +334,20 @@ if __name__ == "__main__":
         "for implementing the needed load data modifications."
     )
 
+    if fixed_year:
+        # Remove Feb 29 if the model year is not a leap year
+        if not snapshots.is_leap_year[0]:
+            load = load.loc[
+                ~((load.index.month == 2) & (load.index.day == 29))
+                ]
+
+        # Map fixed year onto model year
+        load.index = load.index.map(
+            lambda t: t.replace(year=snapshots.year[0])
+            )
+
     load = load.reindex(index=snapshots)
 
-    # Map the fixed-year load profile onto the model year.
-    if fixed_year:
-        load.index = load.index.map(lambda t: t.replace(year=snapshots.year[0]))
+    assert not load.isna().any().any(), "NaNs introduced during snapshot reindexing."
 
     load.to_csv(snakemake.output[0])

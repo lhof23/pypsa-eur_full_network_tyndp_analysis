@@ -2,8 +2,6 @@ from math import radians, sin, cos, sqrt, atan2
 from pathlib import Path
 import pandas as pd
 
-
-
 def coordinate_distance_km(lon1, lat1, lon2, lat2):
     """Calculate approximate distance between two lon/lat points in km."""
     earth_radius_km = 6371.0
@@ -43,12 +41,14 @@ def create_filtered_transmission_projects(
         "upgraded_links.csv"
         ]
 
-    # Don't include output/template folders as input
-    source_dirs = [
-        folder
-        for folder in base_dir.iterdir()
-        if folder.is_dir() and folder.name not in {output_folder, "template", "tyndp2020"}
-        ]
+    # # Don't include output/template folders as input
+    # source_dirs = [
+    #     folder
+    #     for folder in base_dir.iterdir()
+    #     if folder.is_dir() and folder.name not in {output_folder, "template", "tyndp2020"}
+    #     ]
+
+    source_dirs = [base_dir/"tyndp2024"]
 
     output_dir.mkdir(exist_ok=True)
 
