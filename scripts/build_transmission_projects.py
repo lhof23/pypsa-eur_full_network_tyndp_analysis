@@ -46,15 +46,34 @@ if PYPSA_V1:
 
 
 def add_new_buses(n, new_ports):
-    # Add new buses for the ports which do not have an existing bus close by. If there are multiple ports at the same location, only one bus is added.
+    # Add buses only for unique coordinates
     duplicated = new_ports.duplicated(subset=["x", "y"], keep="first")
-    to_add = new_ports[~duplicated]
+    to_add = new_ports.loc[~duplicated].copy()
+
+    # Generate unique bus names
+    existing_names = set(n.buses.index)
+    bus_names = []
+
+    for port_name in to_add.index:
+        base_name = f"{port_name} bus"
+        name = base_name
+        identifier = 2
+
+        while name in existing_names or name in bus_names:
+            name = f"{base_name} ({identifier})"
+            identifier += 1
+
+        bus_names.append(name)
+
+    # Align all attributes to the generated bus names
+    x = pd.Series(to_add["x"].to_numpy(), index=bus_names)
+    y = pd.Series(to_add["y"].to_numpy(), index=bus_names)
+
     added_buses = n.add(
         "Bus",
-        name=to_add.index,
-        suffix=" bus",
-        x=to_add.x,
-        y=to_add.y,
+        name=bus_names,
+        x=x,
+        y=y,
         v_nom=380,
         under_construction=True,
         symbol="substation",
@@ -62,28 +81,41 @@ def add_new_buses(n, new_ports):
         substation_lv=False,
         carrier="AC",
     )
-    new_buses = n.buses.loc[added_buses].copy().dropna(axis=1, how="all")
-    new_ports.loc[to_add.index, "neighbor"] = added_buses
-    new_ports["neighbor"] = new_ports.groupby(["x", "y"])["neighbor"].transform("first")
-    return new_ports, new_buses
 
+    new_buses = n.buses.loc[added_buses].copy().dropna(axis=1, how="all")
+
+    # Map original port names to the generated bus names
+    port_to_bus = dict(zip(to_add.index, added_buses))
+    new_ports.loc[to_add.index, "neighbor"] = pd.Series(port_to_bus)
+
+    # Ports at identical coordinates share the same bus
+    new_ports["neighbor"] = (
+        new_ports.groupby(["x", "y"])["neighbor"].transform("first")
+    )
+
+    return new_ports, new_buses
 
 def find_country_for_bus(bus, shapes):
     """
-    Find the country of a bus based on its coordinates and the provided
-    shapefile.
-
-    Shapefile must contain a column "country" with the country names.
+    Find the country of a bus based on its coordinates.
+    Returns None if no country shape contains the bus.
     """
     point = Point(bus.x, bus.y)
     country = shapes.loc[shapes.contains(point), "country"]
-    return country.values[0]
+
+    return country.iloc[0] if not country.empty else None
+
+def coordinates_km(x, y):
+    """Coordinates in km (ETRS89-LAEA Europe, EPSG:3035), for distances in km."""
+    points = gpd.GeoSeries(gpd.points_from_xy(x, y), crs=4326).to_crs(3035)
+    return np.column_stack([points.x, points.y]) / 1000
 
 
 def connect_new_lines(
     lines,
     n,
     new_buses_df,
+    country_shapes=None,
     offshore_shapes=None,
     distance_upper_bound=np.inf,
     bus_carrier="AC",
@@ -91,38 +123,80 @@ def connect_new_lines(
     """
     Find the closest existing bus to the port of each line.
 
-    If closest bus is further away than distance_upper_bound and is
-    inside an offshore region, a new bus is created. and the line is
-    connected to it.
+    If closest bus is further away than distance_upper_bound (in km),
+    a new bus is created and the line is connected to it.
     """
     bus_carrier = np.atleast_1d(bus_carrier)
     buses = n.buses.query("carrier in @bus_carrier").copy()
-    bus_tree = spatial.KDTree(buses[["x", "y"]])
+    bus_tree = spatial.KDTree(coordinates_km(buses["x"], buses["y"]))
 
+    # Combine country and offshore shapes, if provided
+    shape_frames = []
+
+    if country_shapes is not None and not country_shapes.empty:
+        shape_frames.append(country_shapes)
+
+    if offshore_shapes is not None and not offshore_shapes.empty:
+        offshore = offshore_shapes.copy()
+
+        if country_shapes is not None and not country_shapes.empty:
+            if offshore.crs != country_shapes.crs:
+                offshore = offshore.to_crs(country_shapes.crs)
+
+        shape_frames.append(offshore)
+
+    if shape_frames:
+        all_shapes = gpd.GeoDataFrame(
+            pd.concat(shape_frames, ignore_index=True),
+            geometry="geometry",
+            crs=shape_frames[0].crs,
+        )
+    else:
+        all_shapes = None
+    
     for port in [0, 1]:
         lines_port = lines["geometry"].apply(
             lambda x: pd.Series(
                 get_bus_coords_from_port(x, port=port), index=["x", "y"]
             )
         )
-        distances, indices = bus_tree.query(lines_port)
+        distances, indices = bus_tree.query(coordinates_km(lines_port["x"], lines_port["y"]))
         # Series of lines with closest bus in the existing network and whether they match the distance criterion
         lines_port["neighbor"] = buses.iloc[indices].index
         lines_port["match_distance"] = distances < distance_upper_bound
         # For buses which are not close to any existing bus, only add a new bus if the line is going offshore (e.g. North Sea Wind Power Hub)
-        if not lines_port.match_distance.all() and offshore_shapes.union_all():
-            potential_new_buses = lines_port[~lines_port.match_distance]
-            is_offshore = potential_new_buses.apply(
-                lambda x: offshore_shapes.union_all().contains(Point(x.x, x.y)), axis=1
-            )
-            new_buses = potential_new_buses[is_offshore]
-            if not new_buses.empty:
-                new_port, new_buses = add_new_buses(n, new_buses)
-                new_buses["country"] = new_buses.apply(
-                    lambda bus: find_country_for_bus(bus, offshore_shapes), axis=1
-                )
+        # if not lines_port.match_distance.all() and offshore_shapes.union_all():
+        #     potential_new_buses = lines_port[~lines_port.match_distance]
+        #     is_offshore = potential_new_buses.apply(
+        #         lambda x: offshore_shapes.union_all().contains(Point(x.x, x.y)), axis=1
+        #     )
+        #     new_buses = potential_new_buses[is_offshore]
+        #     if not new_buses.empty:
+        #         new_port, new_buses = add_new_buses(n, new_buses)
+        #         new_buses["country"] = new_buses.apply(
+        #             lambda bus: find_country_for_bus(bus, offshore_shapes), axis=1
+        #         )
+        #         lines_port.loc[new_port.index, "match_distance"] = True
+        #         lines_port.loc[new_port.index, "neighbor"] = new_port.neighbor
+        #         new_buses_df = pd.concat([new_buses_df, new_buses])
+
+        # Create new buses for all ports too far from existing buses
+        if not lines_port.match_distance.all():
+            potential_new_buses = lines_port[~lines_port.match_distance].copy()
+
+            if not potential_new_buses.empty:
+                new_port, new_buses = add_new_buses(n, potential_new_buses)
+
+                # Assign countries using both onshore and offshore shapes
+                if all_shapes is not None:
+                    new_buses["country"] = new_buses.apply(
+                        lambda bus: find_country_for_bus(bus, all_shapes),
+                        axis=1,
+                    )
+
                 lines_port.loc[new_port.index, "match_distance"] = True
                 lines_port.loc[new_port.index, "neighbor"] = new_port.neighbor
+
                 new_buses_df = pd.concat([new_buses_df, new_buses])
 
         if not lines_port.match_distance.all():
@@ -203,7 +277,15 @@ def get_bus_coords_from_port(linestring, port=0):
     return coords
 
 
-def find_closest_lines(lines, new_lines, distance_upper_bound=0.1, type="new"):
+def branches_km(coords):
+    """Rows (x0, y0, x1, y1) in degrees -> the same in km (EPSG:3035)."""
+    coords = np.asarray(coords, dtype=float)
+    start = coordinates_km(coords[:, 0], coords[:, 1])
+    end = coordinates_km(coords[:, 2], coords[:, 3])
+    return np.hstack([start, end])
+
+
+def find_closest_lines(lines, new_lines, distance_upper_bound=10, type="new"):
     """
     Find the closest lines in the existing set of lines to a set of new lines.
 
@@ -211,7 +293,9 @@ def find_closest_lines(lines, new_lines, distance_upper_bound=0.1, type="new"):
     ----------
     lines (pandas.DataFrame): DataFrame of the existing lines.
     new_lines (pandas.DataFrame): DataFrame with column geometry containing the new lines.
-    distance_upper_bound (float, optional): Maximum distance to consider a line as a match. Defaults to 0.1 which corresponds to approximately 15 km.
+    distance_upper_bound (float, optional): Maximum distance in km to consider a line as a match: the
+        distance between the start points and between the end points combined (square root of the sum of
+        both squared). Defaults to 10 km.
 
     Returns
     -------
@@ -226,8 +310,8 @@ def find_closest_lines(lines, new_lines, distance_upper_bound=0.1, type="new"):
             new_lines["geometry"].apply(get_branch_coords_from_geometry, reversed=True),
         ]
     )
-    treelines = np.vstack(treelines)
-    querylines = np.vstack(querylines)
+    treelines = branches_km(np.vstack(treelines))
+    querylines = branches_km(np.vstack(querylines))
     tree = spatial.KDTree(treelines)
     dist, ind = tree.query(querylines, distance_upper_bound=distance_upper_bound)
     found_b = ind < len(lines)
@@ -252,10 +336,10 @@ def find_closest_lines(lines, new_lines, distance_upper_bound=0.1, type="new"):
             )
             line_map = line_map[to_keep]
             if not line_map.empty:
-                logger.warning(
-                    "Found new lines similar to existing lines:\n"
+                logger.info(
+                    "Found new lines similar to existing lines (dropped as duplicates unless "
+                    "marked keep_duplicate, see below):\n"
                     + str(line_map["existing_line"].to_dict())
-                    + "\n Lines are assumed to be duplicated and will be ignored."
                 )
     elif type == "upgraded":
         if len(found_i) < len(new_lines):
@@ -270,6 +354,70 @@ def find_closest_lines(lines, new_lines, distance_upper_bound=0.1, type="new"):
         lambda ds: ~ds.index.duplicated(keep="first")
     ].sort_index()["existing_line"]
     return line_map
+
+
+def use_given_lines(line_map, lines, existing):
+    """
+    Upgrade the existing line named in the column 'existing_line' of the
+    project file (e.g. one of several parallel lines between the same buses)
+    instead of the nearest one.
+    """
+    if "existing_line" not in lines:
+        return line_map
+    given = lines["existing_line"].dropna().astype(str)
+    unknown = given[~given.isin(existing.index)]
+    if not unknown.empty:
+        logger.warning(
+            "Upgraded lines refer to lines not in the network, the nearest line is used instead:\n"
+            + str(unknown.to_dict())
+        )
+    given = given[given.isin(existing.index)]
+    line_map = pd.concat([line_map.drop(given.index, errors="ignore"), given])
+    line_map = line_map.reindex([i for i in lines.index if i in line_map.index])
+    line_map.index.name = "new_lines"
+    return line_map.rename("existing_line")
+
+
+def keep_marked_duplicates(duplicates, new_lines):
+    """
+    Projects marked 'keep_duplicate' in the project file (e.g. by
+    merge_transmission_projects.py: a new line next to an existing one) are
+    kept, although they are close to an existing line of similar voltage.
+    """
+    if "keep_duplicate" not in new_lines or duplicates.empty:
+        return duplicates
+    marked = new_lines.index[
+        new_lines["keep_duplicate"].astype(str).str.strip().str.lower().isin(["true", "1", "yes"])
+    ]
+    kept = duplicates.index.intersection(marked)
+    if len(kept):
+        logger.info(
+            "Kept although similar to existing lines (keep_duplicate):\n"
+            + str(duplicates.loc[kept].to_dict())
+        )
+    dropped = duplicates.drop(kept)
+    if len(dropped):
+        logger.warning(
+            "Dropped as duplicates of existing lines:\n" + str(dropped.to_dict())
+        )
+    return dropped
+
+
+def drop_retired(upgraded, attr):
+    """
+    Upgrades to 0 circuits (lines: num_parallel) or 0 MW (links: p_nom): the
+    existing line is retired, it is decommissioned (or removed, see
+    replaced_lines) without a replacement.
+    """
+    if attr not in upgraded:
+        return upgraded
+    retired = upgraded.index[pd.to_numeric(upgraded[attr], errors="coerce") == 0]
+    if len(retired):
+        logger.info(
+            f"Retired without replacement ({attr} = 0): "
+            + ", ".join(str(i).removesuffix("_upgraded") for i in retired)
+        )
+    return upgraded.drop(retired)
 
 
 def adjust_decommissioning(upgraded_lines, line_map):
@@ -306,10 +454,16 @@ def get_upgraded_lines(branch_component, n, upgraded_lines, line_map):
     lines_to_add = pd.concat([lines_to_add, upgraded_lines[new_columns]], axis=1)
     # only consider columns of original upgraded lines and bus0 and bus1
     lines_to_add = lines_to_add.loc[:, ["bus0", "bus1", *upgraded_lines.columns]]
-    # set capacity of upgraded lines to capacity of existing lines
-    lines_to_add[nominal_attrs[branch_component]] = n.df(branch_component).loc[
-        line_map, nominal_attrs[branch_component]
-    ]
+    # set capacity of upgraded lines to capacity of existing lines (lines: s_nom
+    # is computed later from type, v_nom and num_parallel); an upgraded link
+    # keeps the p_nom given in the project file, if any
+    attr = nominal_attrs[branch_component]
+    existing_capacity = n.df(branch_component).loc[line_map, attr].to_numpy(dtype=float)
+    if branch_component == "Link" and attr in upgraded_lines:
+        given = pd.to_numeric(upgraded_lines[attr], errors="coerce").to_numpy(dtype=float)
+        lines_to_add[attr] = np.where(np.isnan(given), existing_capacity, given)
+    else:
+        lines_to_add[attr] = existing_capacity
     # change index of new lines to avoid duplicates
     lines_to_add.index = lines_to_add.index.astype(str) + "_upgraded"
     return lines_to_add
@@ -386,11 +540,15 @@ def add_projects(
     adjust_links_df,
     new_buses_df,
     europe_shape,
+    country_shapes,
     offshore_shapes,
     path,
     plan,
     status=["confirmed", "under construction"],
     skip=[],
+    connect_distance_km=10,
+    duplicate_distance_km=10,
+    upgrade_distance_km=25,
 ):
     lines_dict = get_project_files(path, skip=skip)
     for key, lines in lines_dict.items():
@@ -403,12 +561,19 @@ def add_projects(
             continue
         if key == "new_lines":
             new_lines, new_buses_df = connect_new_lines(
-                lines, n, new_buses_df, bus_carrier="AC"
+                lines,
+                n,
+                new_buses_df,
+                country_shapes=country_shapes,
+                bus_carrier="AC",
+                distance_upper_bound=connect_distance_km,
             )
             duplicate_lines = find_closest_lines(
-                n.lines, new_lines, distance_upper_bound=0.10, type="new"
+                n.lines, new_lines, distance_upper_bound=duplicate_distance_km, type="new"
             )
+            duplicate_lines = keep_marked_duplicates(duplicate_lines, new_lines)
             new_lines = new_lines.drop(duplicate_lines.index, errors="ignore")
+            new_lines = new_lines.drop(columns="keep_duplicate", errors="ignore")
             new_lines_df = pd.concat([new_lines_df, new_lines])
             # add new lines to network to be able to find added duplicates
             n.add("Line", new_lines.index, **new_lines)
@@ -417,38 +582,49 @@ def add_projects(
                 lines,
                 n,
                 new_buses_df,
+                country_shapes=country_shapes,
                 offshore_shapes=offshore_shapes,
-                distance_upper_bound=0.4,
+                distance_upper_bound=connect_distance_km,
                 bus_carrier=["AC", "DC"],
             )
             duplicate_links = find_closest_lines(
-                n.links, new_links, distance_upper_bound=0.10, type="new"
+                n.links, new_links, distance_upper_bound=duplicate_distance_km, type="new"
             )
+            duplicate_links = keep_marked_duplicates(duplicate_links, new_links)
             new_links = new_links.drop(duplicate_links.index, errors="ignore")
+            new_links = new_links.drop(columns="keep_duplicate", errors="ignore")
             set_underwater_fraction(new_links, offshore_shapes)
             new_links_df = pd.concat([new_links_df, new_links])
             # add new links to network to be able to find added duplicates
             n.add("Link", new_links.index, **new_links)
         elif key == "upgraded_lines":
             line_map = find_closest_lines(
-                n.lines, lines, distance_upper_bound=0.30, type="upgraded"
+                n.lines, lines, distance_upper_bound=upgrade_distance_km, type="upgraded"
             )
-            upgraded_lines = lines.loc[line_map.index]
+            line_map = use_given_lines(line_map, lines, n.lines)
+            upgraded_lines = lines.loc[line_map.index].drop(
+                columns="existing_line", errors="ignore"
+            )
             lines_to_adjust = adjust_decommissioning(upgraded_lines, line_map)
             adjust_lines_df = pd.concat([adjust_lines_df, lines_to_adjust])
             upgraded_lines = get_upgraded_lines("Line", n, upgraded_lines, line_map)
+            upgraded_lines = drop_retired(upgraded_lines, "num_parallel")
             new_lines_df = pd.concat([new_lines_df, upgraded_lines])
         elif key == "upgraded_links":
             line_map = find_closest_lines(
                 n.links.query("carrier=='DC'"),
                 lines,
-                distance_upper_bound=0.30,
+                distance_upper_bound=upgrade_distance_km,
                 type="upgraded",
             )
-            upgraded_links = lines.loc[line_map.index]
+            line_map = use_given_lines(line_map, lines, n.links.query("carrier=='DC'"))
+            upgraded_links = lines.loc[line_map.index].drop(
+                columns="existing_line", errors="ignore"
+            )
             links_to_adjust = adjust_decommissioning(upgraded_links, line_map)
             adjust_links_df = pd.concat([adjust_links_df, links_to_adjust])
             upgraded_links = get_upgraded_lines("Link", n, upgraded_links, line_map)
+            upgraded_links = drop_retired(upgraded_links, "p_nom")
             new_links_df = pd.concat([new_links_df, upgraded_links])
             set_underwater_fraction(new_links_df, offshore_shapes)
         else:
@@ -485,6 +661,9 @@ if __name__ == "__main__":
     new_buses_df = pd.DataFrame()
 
     europe_shape = gpd.read_file(snakemake.input.europe_shape).loc[0, "geometry"]
+    country_shapes = gpd.read_file(snakemake.input.country_shapes).rename(
+        {"name": "country"}, axis=1
+    )
     offshore_shapes = gpd.read_file(snakemake.input.offshore_shapes).rename(
         {"name": "country"}, axis=1
     )
@@ -507,17 +686,34 @@ if __name__ == "__main__":
                 adjust_links_df,
                 new_buses_df,
                 europe_shape,
+                country_shapes,
                 offshore_shapes,
                 path=path,
                 plan=project,
                 status=transmission_projects["status"],
                 skip=transmission_projects["skip"],
+                connect_distance_km=transmission_projects.get("connect_distance_km", 10),
+                duplicate_distance_km=transmission_projects.get("duplicate_distance_km", 10),
+                upgrade_distance_km=transmission_projects.get("upgrade_distance_km", 25),
             )
         )
     if not new_lines_df.empty:
         line_type = "Al/St 240/40 4-bundle 380.0"
         # Add new line type for new lines
+        logger.info(
+            "new_lines_df shape before filling type: %s",
+            new_lines_df.shape
+            )
+        logger.info(
+            "new_lines_df columns before filling type: %s",
+            new_lines_df.columns.tolist()
+            )
+
+        if "type" not in new_lines_df.columns:
+            new_lines_df["type"] = pd.NA
+
         new_lines_df["type"] = new_lines_df["type"].fillna(line_type)
+
         new_lines_df["num_parallel"] = new_lines_df["num_parallel"].fillna(2)
         if "underground" in new_lines_df.columns:
             new_lines_df["underground"] = (

@@ -1,0 +1,730 @@
+{
+  "4|To|Feira (by Ribeira de Pena)": {
+    "choice": "substation",
+    "x": -8.460330963134766,
+    "y": 40.959937575919824,
+    "name": "Subestação da Feira",
+    "osm_id": 751560789
+  },
+  "38|From|Gatica (ES)": {
+    "choice": "substation",
+    "x": -2.8806495666503906,
+    "y": 43.34964897958909,
+    "name": "Subestación de Gatika",
+    "osm_id": 196215046
+  },
+  "38|To|Cubnezais (FR)": {
+    "choice": "manual",
+    "x": -0.43735,
+    "y": 45.072332,
+    "name": "Cubnezais (FR)"
+  },
+  "635|From|Partanna (IT)": {
+    "choice": "substation",
+    "x": 12.852973937988281,
+    "y": 37.695095198876906,
+    "name": "Partanna",
+    "osm_id": 53635045
+  },
+  "635|To|Mlaabi (TN)": {
+    "choice": "map"
+  },
+  "1041|From|Villanova (IT)": {
+    "choice": "substation",
+    "x": 14.129416,
+    "y": 42.403727,
+    "name": "Fano Entroterra",
+    "osm_id": 74943205
+  },
+  "1041|To|S. Barbara (IT)": {
+    "choice": "manual",
+    "x": 13.501961,
+    "y": 43.572488,
+    "name": "S. Barbara (IT)"
+  },
+  "462|To|Turleenan (NI)": {
+    "choice": "manual",
+    "x": -6.681302,
+    "y": 54.511884,
+    "name": "Turleenan (NI)"
+  },
+  "779|From|F. Alentejo (by Panóias\\Ourique)": {
+    "choice": "substation",
+    "x": -8.127822875976562,
+    "y": 38.055120207313415,
+    "name": "Subestação de Ferreira do Alentejo",
+    "osm_id": 144635505
+  },
+  "1710|To|Pyhänselkä": {
+    "choice": "manual",
+    "x": 25.694618,
+    "y": 65.266706,
+    "name": "Pyhänselkä"
+  },
+  "86|From|Foggia (IT)": {
+    "choice": "substation",
+    "x": 15.53964614868164,
+    "y": 41.502020928713314,
+    "name": "Foggia",
+    "osm_id": 418565263
+  },
+  "665|From|Wolmirstedt (DE)": {
+    "choice": "substation",
+    "x": 11.633491516113281,
+    "y": 52.26868262586711,
+    "name": "Wolmirstedt Konverterstation",
+    "osm_id": 1295839570
+  },
+  "800|From|Varna(BG)": {
+    "choice": "substation",
+    "x": 27.50701904296875,
+    "y": 43.31468696117797,
+    "name": "Подстанция Варна",
+    "osm_id": 144787750
+  },
+  "800|To|Burgas(BG)": {
+    "choice": "substation",
+    "x": 27.356643676757812,
+    "y": 42.61690716307279,
+    "name": "Ветрен",
+    "osm_id": 176754569
+  },
+  "238|To|Pancevo (RS)": {
+    "choice": "substation",
+    "x": 20.698928833007812,
+    "y": 44.86864461782696,
+    "name": "Панчево 2",
+    "osm_id": 52456886
+  },
+  "270|To|Timisoara-Sacalaz (RO)": {
+    "choice": "by_hand"
+  },
+  "382|To|Neris": {
+    "choice": "substation",
+    "x": 25.424423217773438,
+    "y": 54.856256231809496,
+    "name": "Neries TP",
+    "osm_id": 25698690
+  },
+  "1011|From|Tsirguliina (EE)": {
+    "choice": "substation",
+    "x": 26.177330017089844,
+    "y": 57.84767441961376,
+    "name": "Tsinguliina alajaam",
+    "osm_id": 34685113
+  },
+  "1012|From|Balti": {
+    "choice": "manual",
+    "x": 28.11919,
+    "y": 59.357314,
+    "name": "Balti"
+  },
+  "1013|To|Tsirguliina ": {
+    "choice": "substation",
+    "x": 26.177330017089844,
+    "y": 57.84767441961376,
+    "name": "Tsinguliina alajaam",
+    "osm_id": 34685113
+  },
+  "1034|From|Gižai": {
+    "choice": "substation",
+    "x": 23.213424682617188,
+    "y": 54.58678624168227,
+    "name": "Gižų TP",
+    "osm_id": 215671382
+  },
+  "1034|To|Elk Bis": {
+    "choice": "manual",
+    "x": 22.301517,
+    "y": 53.75739,
+    "name": "Elk Bis"
+  },
+  "1565|To|Vilnius": {
+    "choice": "substation",
+    "x": 25.116634368896484,
+    "y": 54.611646769990756,
+    "name": "Vilniaus TP",
+    "osm_id": 158505202
+  },
+  "382|From|Vilnius": {
+    "choice": "substation",
+    "x": 25.116634368896484,
+    "y": 54.611646769990756,
+    "name": "Vilniaus TP",
+    "osm_id": 158505202
+  },
+  "1634|From|KHAE": {
+    "choice": "by_hand"
+  },
+  "1659|From|Darbenai": {
+    "choice": "by_hand"
+  },
+  "1662|From|Pila Krzewina": {
+    "choice": "substation",
+    "x": 16.872940063476562,
+    "y": 53.078146301384514,
+    "name": "Stacja elektroenergetyczna \"Piła Krzewina\" 400/220/110 kV",
+    "osm_id": 238640596
+  },
+  "1665|To|Gdansk Blonia": {
+    "choice": "substation",
+    "x": 18.709716796875,
+    "y": 54.338646303406485,
+    "name": "Stacja elektroenergetyczna 400/110kV „SE Gdańsk Błonia”",
+    "osm_id": 112614319
+  },
+  "1409|To|Korakia (Crete)Site": {
+    "choice": "substation",
+    "x": 24.936561584472656,
+    "y": 35.36385594056946,
+    "name": "Damasta Converter Station",
+    "osm_id": 1489283728
+  },
+  "627|From|SS Bajina Basta": {
+    "choice": "by_hand"
+  },
+  "628|From|SS Bajina Basta": {
+    "choice": "substation",
+    "x": 19.50021743774414,
+    "y": 43.95303488136494,
+    "name": "Бајина Башта",
+    "osm_id": 317497727
+  },
+  "628|To|SS Obrenovac": {
+    "choice": "substation",
+    "x": 20.167980194091797,
+    "y": 44.66425772271014,
+    "name": "Обреновац",
+    "osm_id": 52564762
+  },
+  "630|From|SS Bajina Basta": {
+    "choice": "by_hand"
+  },
+  "1888|From|SS Visegrad": {
+    "choice": "manual",
+    "x": 19.282191,
+    "y": 43.792113,
+    "name": "SS Visegrad"
+  },
+  "664|From|Brunsbüttel, Wilster": {
+    "choice": "substation",
+    "x": 9.34335708618164,
+    "y": 53.92172919698921,
+    "name": "Südlink V4 HVDC Wilster",
+    "osm_id": 1565840573
+  },
+  "664|To|Großgartach, Bergrheinfeld West": {
+    "choice": "substation",
+    "x": 9.149208068847656,
+    "y": 49.14286399191923,
+    "name": "Umspannwerk Großgartach TransnetBW 380kV",
+    "osm_id": 1327333163
+  },
+  "1384|From|Castasegna": {
+    "choice": "manual",
+    "x": 9.51725,
+    "y": 46.33421,
+    "name": "Castasegna"
+  },
+  "660|To|Philippsburg (DE)": {
+    "choice": "substation",
+    "x": 8.440933227539062,
+    "y": 49.25021534059614,
+    "name": "Philippsburg",
+    "osm_id": 48057110
+  },
+  "1205|From|Debrecen Dél": {
+    "choice": "manual",
+    "x": 21.511456,
+    "y": 47.616045,
+    "name": "Debrecen Dél"
+  },
+  "1865|To|Bekescsaba": {
+    "choice": "substation",
+    "x": 21.014270782470703,
+    "y": 46.70691089512585,
+    "name": "Békéscsaba OVIT alállomás",
+    "osm_id": 195168461
+  },
+  "1212|From|Ejea de los Caballeros": {
+    "choice": "by_hand"
+  },
+  "604|From|Liefkenshoek (BE)": {
+    "choice": "manual",
+    "x": 4.24825,
+    "y": 51.36969,
+    "name": "Liefkenshoek (BE)"
+  },
+  "1458|From|Codrongianos - Lucciana": {
+    "choice": "by_hand"
+  },
+  "1628|From|Grain West 400kV Substation": {
+    "choice": "substation",
+    "x": 0.712738037109375,
+    "y": 51.445127575915826,
+    "name": "Grain Synchronous Condenser",
+    "osm_id": 1237240945
+  },
+  "1472|From|St. Peter": {
+    "choice": "manual",
+    "x": 13.08223,
+    "y": 48.2561,
+    "name": "St. Peter"
+  },
+  "1473|From|Isar/Altheim/Ottenhofen (DE)": {
+    "choice": "by_hand"
+  },
+  "1478|From|DEKANI": {
+    "choice": "manual",
+    "x": 13.7980217,
+    "y": 45.5532454,
+    "name": "DEKANI"
+  },
+  "1630|From|Aach (DE)": {
+    "choice": "manual",
+    "x": 6.5681151,
+    "y": 49.7992523,
+    "name": "Aach (DE)"
+  },
+  "1630|To|Bofferdange (LU)": {
+    "choice": "manual",
+    "x": 6.13948,
+    "y": 49.668518,
+    "name": "Bofferdange (LU)"
+  },
+  "1521|To|Fano": {
+    "choice": "substation",
+    "x": 12.955799102783203,
+    "y": 43.7874540726434,
+    "name": "Fano Entroterra",
+    "osm_id": 74943205
+  },
+  "1557|From|Caracoli": {
+    "choice": "manual",
+    "x": 13.735399,
+    "y": 37.966904,
+    "name": "Caracoli"
+  },
+  "1536|To|Djerdap": {
+    "choice": "substation",
+    "x": 22.52420425415039,
+    "y": 44.6651123612245,
+    "name": "Ђердап 1",
+    "osm_id": 238952272
+  },
+  "1538|From|WPP Cibuk": {
+    "choice": "substation",
+    "x": 20.921573638916016,
+    "y": 44.92263670386148,
+    "name": "Чибук 1",
+    "osm_id": 808253261
+  },
+  "1538|To|SS Belgrade 50": {
+    "choice": "substation",
+    "x": 20.38410186767578,
+    "y": 44.823125462261665,
+    "name": "Београд 5",
+    "osm_id": 236134509
+  },
+  "1699|From|SS Jagodina 4": {
+    "choice": "substation",
+    "x": 21.293907165527344,
+    "y": 43.95476498408513,
+    "name": "Јагодина 4",
+    "osm_id": 240179355
+  },
+  "1699|To|SS Pozarevac 3": {
+    "choice": "substation",
+    "x": 21.207218170166016,
+    "y": 44.72941825058685,
+    "name": "Дрмно",
+    "osm_id": 174921474
+  },
+  "1544|From|Rilland": {
+    "choice": "substation",
+    "x": 4.21875,
+    "y": 51.423831536087924,
+    "name": "380 kV Rilland",
+    "osm_id": 577158336
+  },
+  "1544|To|Tilburg": {
+    "choice": "substation",
+    "x": 5.064353942871094,
+    "y": 51.60757003871095,
+    "name": "380 kV Tilburg",
+    "osm_id": 1061622596
+  },
+  "1622|From|Bitola": {
+    "choice": "substation",
+    "x": 21.472434997558594,
+    "y": 41.057090858319434,
+    "name": "Битола 2",
+    "osm_id": 196633567
+  },
+  "1622|To|Elbasan": {
+    "choice": "manual",
+    "x": 20.06236,
+    "y": 41.089981,
+    "name": "Elbasan"
+  },
+  "1593|From|Gatica": {
+    "choice": "substation",
+    "x": -2.8806495666503906,
+    "y": 43.34964897958909,
+    "name": "Subestación de Gatika",
+    "osm_id": 196215046
+  },
+  "1595|From|Gatica": {
+    "choice": "substation",
+    "x": -2.8806495666503906,
+    "y": 43.34964897958909,
+    "name": "Subestación de Gatika",
+    "osm_id": 196215046
+  },
+  "1595|To|Ichaso": {
+    "choice": "substation",
+    "x": -2.274169921875,
+    "y": 43.06136305230787,
+    "name": "Subestación de Itxaso",
+    "osm_id": 196202213
+  },
+  "1597|From|Gatica": {
+    "choice": "substation",
+    "x": -2.8806495666503906,
+    "y": 43.34964897958909,
+    "name": "Subestación de Gatika",
+    "osm_id": 196215046
+  },
+  "1677|From|NI Kilroot 275kV (TBC)": {
+    "choice": "substation",
+    "x": -5.767993927001953,
+    "y": 54.72709850977971,
+    "name": "Kilroot 275kV Substation",
+    "osm_id": 339008021
+  },
+  "1677|To|GB Hunterston 400kV (TBC)": {
+    "choice": "manual",
+    "x": -4.890579,
+    "y": 55.720143,
+    "name": "GB Hunterston 400kV (TBC)"
+  },
+  "1682|From|Wadi El Natroon": {
+    "choice": "substation",
+    "x": 23.734588623046875,
+    "y": 38.10106333042556,
+    "name": "ΚΥΤ ΑΧΑΡΝΩΝ",
+    "osm_id": 85585500
+  },
+  "1688|From|Nuojuankangas": {
+    "choice": "substation",
+    "x": 26.70003890991211,
+    "y": 64.58021696170269,
+    "name": "Nuojuankankaan sähköasema",
+    "osm_id": 1137690029
+  },
+  "1688|To|Huutokoski": {
+    "choice": "substation",
+    "x": 27.670440673828125,
+    "y": 62.21291468471272,
+    "name": "Huutokosken sähköasema",
+    "osm_id": 881741424
+  },
+  "1689|To|Nuojuankangas": {
+    "choice": "substation",
+    "x": 26.70003890991211,
+    "y": 64.58021696170269,
+    "name": "Nuojuankankaan sähköasema",
+    "osm_id": 1137690029
+  },
+  "1697|From|Petäjävesi/Toivila": {
+    "choice": "substation",
+    "x": 25.143585205078125,
+    "y": 62.2795030758403,
+    "name": "Petäjäveden sähköasema",
+    "osm_id": 167705754
+  },
+  "1780|From|Jylkkä": {
+    "choice": "substation",
+    "x": 24.240474700927734,
+    "y": 64.28886695487027,
+    "name": "Jylkän sähköasema",
+    "osm_id": 551596913
+  },
+  "1780|To|Toivila": {
+    "choice": "manual",
+    "x": 25.127889,
+    "y": 61.892685,
+    "name": "Toivila"
+  },
+  "1781|From|Nuojuankangas": {
+    "choice": "substation",
+    "x": 26.70003890991211,
+    "y": 64.58021696170269,
+    "name": "Nuojuankankaan sähköasema",
+    "osm_id": 1137690029
+  },
+  "1781|To|Petäjävesi": {
+    "choice": "substation",
+    "x": 25.143585205078125,
+    "y": 62.2795030758403,
+    "name": "Petäjäveden sähköasema",
+    "osm_id": 167705754
+  },
+  "1709|From|Atherinolakkos (Crete)": {
+    "choice": "manual",
+    "x": 24.936701,
+    "y": 35.36365,
+    "name": "Atherinolakkos (Crete)"
+  },
+  "1707|From|East Anglia, connection node 400kV Substation": {
+    "choice": "substation",
+    "x": 1.0567474365234375,
+    "y": 52.07391428676823,
+    "name": "East Anglia ONE Substation",
+    "osm_id": 690336297
+  },
+  "1707|To|Niederlangen, Germany": {
+    "choice": "substation",
+    "x": 7.194499969482422,
+    "y": 52.86985507048685,
+    "name": "Niederlangen",
+    "osm_id": 797009308
+  },
+  "1716|From|Chania I": {
+    "choice": "manual",
+    "x": 24.037426,
+    "y": 35.489273,
+    "name": "Chania I"
+  },
+  "1716|To|Molai (through Sklavouna Terminal)": {
+    "choice": "substation",
+    "x": 23.012409210205078,
+    "y": 36.576938177871014,
+    "name": "ΤΕΡΜΑΤΙΚΟ ΑΝΤΙΣΤΑΘΜΙΣΗΣ",
+    "osm_id": 1030675968
+  },
+  "1717|To|Koumoundouros": {
+    "choice": "substation",
+    "x": 23.623695373535156,
+    "y": 38.033354718678474,
+    "name": "ΚΥΤ ΚΟΥΜΟΥΝΔΟΥΡΟΥ",
+    "osm_id": 51408420
+  },
+  "645|From|Laino (IT)": {
+    "choice": "manual",
+    "x": 16.02762,
+    "y": 39.989677,
+    "name": "Laino (IT)"
+  },
+  "645|To|Altomonte (IT)": {
+    "choice": "manual",
+    "x": 16.214713,
+    "y": 39.712574,
+    "name": "Altomonte (IT)"
+  },
+  "1727|From|Montecorvino (IT)": {
+    "choice": "manual",
+    "x": 14.983324,
+    "y": 40.645154,
+    "name": "Montecorvino (IT)"
+  },
+  "1727|To|Benevento (IT)": {
+    "choice": "substation",
+    "x": 14.71670150756836,
+    "y": 41.11479674494297,
+    "name": "Benevento 2",
+    "osm_id": 83058212
+  },
+  "1787|From|Nea Santa": {
+    "choice": "substation",
+    "x": 25.746803283691406,
+    "y": 41.10031034567662,
+    "name": "Κέντρο Υπερυψηλής Τάσης (ΚΥΤ) Νέας Σάντας",
+    "osm_id": 141220249
+  },
+  "1787|To|Fillipi": {
+    "choice": "substation",
+    "x": 24.261932373046875,
+    "y": 41.0459578868106,
+    "name": "Κέντρο Υπερυψηλής Τάσης (ΚΥΤ) Φιλίππων",
+    "osm_id": -18916482
+  },
+  "1742|From|SS Subotica 3": {
+    "choice": "manual",
+    "x": 19.714349,
+    "y": 46.039414,
+    "name": "SS Subotica 3"
+  },
+  "1743|From|SS Sombor 3": {
+    "choice": "substation",
+    "x": 19.167194366455078,
+    "y": 45.76740321596149,
+    "name": "Сомбор 3",
+    "osm_id": 238954545
+  },
+  "1743|To|SS Novi Sad 3": {
+    "choice": "substation",
+    "x": 19.845428466796875,
+    "y": 45.33983917853069,
+    "name": "Нови Сад 3",
+    "osm_id": 144936638
+  },
+  "1744|From|SS Belgrade 50": {
+    "choice": "substation",
+    "x": 19.76766586303711,
+    "y": 45.53749739823768,
+    "name": "Србобран",
+    "osm_id": 273601210
+  },
+  "1744|To|SS Sremska Mitrovica 2": {
+    "choice": "substation",
+    "x": 19.612483978271484,
+    "y": 45.016272785776266,
+    "name": "Сремска Митровица 2",
+    "osm_id": 236110936
+  },
+  "1751|To|In Italy (IT): Ragusa Terminal Station (Ragusa TS)": {
+    "choice": "substation",
+    "x": 14.681339263916016,
+    "y": 36.879895227775506,
+    "name": "Ragusa",
+    "osm_id": 57380344
+  },
+  "1771|From|Rakvere": {
+    "choice": "substation",
+    "x": 26.330108642578125,
+    "y": 59.3520085338437,
+    "name": "Rakvere alajaam",
+    "osm_id": 34920699
+  },
+  "1774|To|Rakvere": {
+    "choice": "substation",
+    "x": 26.330108642578125,
+    "y": 59.3520085338437,
+    "name": "Rakvere alajaam",
+    "osm_id": 34920699
+  },
+  "1766|To|Röhrsdorf": {
+    "choice": "manual",
+    "x": 12.814865,
+    "y": 50.85818,
+    "name": "Röhrsdorf"
+  },
+  "1773|From|German Border": {
+    "choice": "substation",
+    "x": 6.177921295166016,
+    "y": 49.95309758533019,
+    "name": "Vianden",
+    "osm_id": 89176956
+  },
+  "1812|From|Bretagne Sud": {
+    "choice": "manual",
+    "x": -3.4507,
+    "y": 47.4393,
+    "name": "Bretagne Sud"
+  },
+  "1812|To|Pluvigner": {
+    "choice": "manual",
+    "x": -3.311879,
+    "y": 47.825146,
+    "name": "Pluvigner"
+  },
+  "1860|From|Suceava": {
+    "choice": "substation",
+    "x": 26.244277954101562,
+    "y": 47.61912409819732,
+    "name": "Suceava",
+    "osm_id": 202948507
+  },
+  "1983|From|400kV Suceava (RO)": {
+    "choice": "substation",
+    "x": 26.244277954101562,
+    "y": 47.61912409819732,
+    "name": "Suceava",
+    "osm_id": 202948507
+  },
+  "1889|From|Montalto": {
+    "choice": "manual",
+    "x": 11.601251,
+    "y": 42.37527,
+    "name": "Montalto"
+  },
+  "1889|To|Avenza": {
+    "choice": "manual",
+    "x": 9.701582,
+    "y": 45.092573,
+    "name": "Avenza"
+  },
+  "1917|From|Villavalle (IT)": {
+    "choice": "manual",
+    "x": 12.687492,
+    "y": 42.556929,
+    "name": "Villavalle (IT)"
+  },
+  "1917|To|S. Barbara (IT)": {
+    "choice": "manual",
+    "x": 11.47882,
+    "y": 43.56439,
+    "name": "S. Barbara (IT)"
+  },
+  "1997|From|Aracthos": {
+    "choice": "substation",
+    "x": 20.965347290039062,
+    "y": 39.1839695432726,
+    "name": "Κέντρο Υπερυψηλής Τάσης Αράχθου",
+    "osm_id": 140248148
+  },
+  "1997|To|Thesprotia": {
+    "choice": "manual",
+    "x": 20.268198,
+    "y": 39.532731,
+    "name": "Thesprotia"
+  },
+  "1988|To|Thesprotia": {
+    "choice": "manual",
+    "x": 20.268198,
+    "y": 39.532731,
+    "name": "Thesprotia"
+  },
+  "1987|To|Constanta South": {
+    "choice": "substation",
+    "x": 28.589515686035156,
+    "y": 44.201281839165304,
+    "name": "Stația de transformare 400/110kV Constanța Nord",
+    "osm_id": 39524931
+  },
+  "2003|To|Bucharest South": {
+    "choice": "substation",
+    "x": 25.967388153076172,
+    "y": 44.40582571411292,
+    "name": "Domnești",
+    "osm_id": 28251692
+  },
+  "2008|From|Bucharest South": {
+    "choice": "substation",
+    "x": 25.967388153076172,
+    "y": 44.40582571411292,
+    "name": "Domnești",
+    "osm_id": 28251692
+  },
+  "2008|To|Constanta South": {
+    "choice": "substation",
+    "x": 28.589515686035156,
+    "y": 44.201281839165304,
+    "name": "Stația de transformare 400/110kV Constanța Nord",
+    "osm_id": 39524931
+  },
+  "1974|From|Bofferdange": {
+    "choice": "manual",
+    "x": 6.140209,
+    "y": 49.66889,
+    "name": "Bofferdange"
+  },
+  "2017|To|Velké Kapušany (SK)": {
+    "choice": "substation",
+    "x": 22.040119171142578,
+    "y": 48.568769899962554,
+    "name": "Veľké Kapušany",
+    "osm_id": 175052362
+  }
+}

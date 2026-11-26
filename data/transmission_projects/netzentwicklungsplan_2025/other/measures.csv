@@ -1,0 +1,541 @@
+﻿project_id,measure_id,measure_name,measure_type,states,nova_category,commissioning_year,start_name,end_name
+P223,M224a,Sahms/Nord - Mühlenbeck,Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Verstärkung,2037,Sahms/Nord,Mühlenbeck
+P223,M224a,Mühlenbeck - Güstrow (3. und 4. System),Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Verstärkung,2037,Mühlenbeck,Güstrow (3. und 4. System)
+AMP-014,M014c,Utfort - Punkt Hüls-West,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Utfort,Punkt Hüls-West
+AMP-014,M014f,Utfort - Osterath,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Utfort,Osterath
+AMP-014,M014g,Punkt Birkenhof - Gellep,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Punkt Birkenhof,Gellep
+P305,M515,Niederstotzingen - Dellmensingen,Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2037,Niederstotzingen,Dellmensingen
+P305,M517,Suchraum Rotensohl - Niederstotzingen,Leitung,['Baden-Württemberg'],Verstärkung,2037,Suchraum Rotensohl,Niederstotzingen
+P305,M851,Goldshöfe - Suchraum Rotensohl,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2037,Goldshöfe,Suchraum Rotensohl
+DC43,DC43,Suchraum Lippborg - Klostermansfeld,Leitung,"['Hessen', 'Niedersachsen', 'Nordrhein-Westfalen', 'Sachsen-Anhalt', 'Thüringen']",Ausbau,,,
+P700,M700a,HansaLink (UK-DE Hybrid Interconnector) Phase 1,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2033,,
+TTG-P53,M350,Suchraum Ludersheim/West - Sittling,Leitung,['Bayern'],Verstärkung,2029,Suchraum Ludersheim/West,Sittling
+TTG-P53,M350,Sittling - Suchraum Rottenburg,Leitung,['Bayern'],Verstärkung,2029,Sittling,Suchraum Rottenburg
+TTG-P53,M350,Suchraum Rottenburg - Altheim,Leitung,['Bayern'],Verstärkung,2029,Suchraum Rottenburg,Altheim
+TTG-P53,M54,Raitersaich/West - Suchraum Ludersheim/West,Leitung,['Bayern'],Verstärkung,2032,Raitersaich/West,Suchraum Ludersheim/West
+50HzT-P180,M406,Marzahn - Friedrichshain,Leitung,['Berlin'],Ausbau Verstärkung,2038,Marzahn,Friedrichshain
+50HzT-P180,M406,Friedrichshain - Mitte,Leitung,['Berlin'],Ausbau Verstärkung,2038,Friedrichshain,Mitte
+50HzT-P180,M406,Mitte - Charlottenburg,Leitung,['Berlin'],Ausbau Verstärkung,2038,Mitte,Charlottenburg
+50HzT-P180,M406,Charlottenburg - Reuter,Leitung,['Berlin'],Ausbau Verstärkung,2038,Charlottenburg,Reuter
+50HzT-P180,M406,Reuter - Teufelsbruch,Leitung,['Berlin'],Ausbau Verstärkung,2038,Reuter,Teufelsbruch
+P52,M94a,Herbertingen - Grünkraut,Leitung,['Baden-Württemberg'],Verstärkung,2035,Herbertingen,Grünkraut
+P52,M94a,Grünkraut - Punkt Neuravensburg mit Abzweig Obermooweiler,Leitung,['Baden-Württemberg'],Verstärkung,2035,Grünkraut,Punkt Neuravensburg mit Abzweig Obermooweiler
+P421,M702,Einführungen UW Trossingen,Leitung,['Baden-Württemberg'],Verstärkung,2035,,
+P302,M511,Höpfingen - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2030,Höpfingen,Hüffenhardt
+DC42,DC42,Sahms/Nord - Jettingen,Leitung,"['Baden-Württemberg', 'Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein']",Ausbau,,,
+DC42,DC42plus,Sahms/Nord - Suchraum Markt Triefenstein,Leitung,"['Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein']",Ausbau,2040,Sahms/Nord,Suchraum Markt Triefenstein
+P51,M37,Großgartach - Endersbach,Leitung,['Baden-Württemberg'],Verstärkung,2031,Großgartach,Endersbach
+P490,M840,Suchraum Petersgmünd - Suchraum Weißenburg,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Petersgmünd,Suchraum Weißenburg
+P490,M840,Suchraum Weißenburg - Suchraum Nördlingen,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Weißenburg,Suchraum Nördlingen
+P490,M840,Suchraum Nördlingen - Suchraum Rotensohl,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Nördlingen,Suchraum Rotensohl
+P675,M854,Suchraum Markt Triefenstein - Höpfingen,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Markt Triefenstein,Höpfingen
+P675,M855,Höpfingen - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2037,Höpfingen,Hüffenhardt
+P675,M855,Hüffenhardt - Großgartach,Leitung,['Baden-Württemberg'],Verstärkung,2037,Hüffenhardt,Großgartach
+P677,M861,Neurott - Hüffenhardt (ad-hoc),Leitung,['Baden-Württemberg'],Verstärkung,2030,Neurott,Hüffenhardt (ad-hoc)
+P304,M514,Kupferzell - Goldshöfe 1 (ad-hoc),Leitung,['Baden-Württemberg'],Verstärkung,2030,Kupferzell,Goldshöfe 1 (ad-hoc)
+P304,M850,Kupferzell - Goldshöfe 2,Leitung,['Baden-Württemberg'],Verstärkung,2037,Kupferzell,Goldshöfe 2
+P303,M857,Großgartach - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2036,Großgartach,Hüffenhardt
+P113,M465,Sahms - Krümmel,Leitung,['Schleswig-Holstein'],Verstärkung,2032,Sahms,Krümmel
+P116,M206,Dollern - Bötersen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Dollern,Bötersen
+P116,M206,Bötersen - Mehringen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Bötersen,Mehringen
+P116,M206,Mehringen - Punkt Steyerberg,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Mehringen,Punkt Steyerberg
+P116,M494,Punkt Steyerberg - Ovenstädt,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Verstärkung,2033,Punkt Steyerberg,Ovenstädt
+P228,M469a,Landesbergen - Ahlten,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Landesbergen,Ahlten
+P228,M469a,Ahlten - Mehrum/Nord,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Ahlten,Mehrum/Nord
+P228,M799,Mehrum/Nord - Liedingen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Mehrum/Nord,Liedingen
+P231,M966,Schenklengsfeld - Suchraum Philippsthal,Leitung,['Hessen'],Ausbau,2037,Schenklengsfeld,Suchraum Philippsthal
+P231,M966,Suchraum Philippsthal - Eiterfeld,Leitung,['Hessen'],Ausbau,2037,Suchraum Philippsthal,Eiterfeld
+P27,M52a,Wehrendorf - Ohlensehlen,Leitung,['Niedersachsen'],Verstärkung,2037,Wehrendorf,Ohlensehlen
+P33,M24b,Wolmirstedt - Helmstedt/Ost,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Wolmirstedt,Helmstedt/Ost
+P33,M24b,Helmstedt/Ost - Suchraum Schöningen,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Helmstedt/Ost,Suchraum Schöningen
+P33,M24b,Suchraum Schöningen - Suchraum Liebenburg,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Suchraum Schöningen,Suchraum Liebenburg
+P33,M24b,Suchraum Liebenburg - Bleckenstedt/Süd,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Suchraum Liebenburg,Bleckenstedt/Süd
+P343,M1018,Oberhaid: UW-Volleinschleifung,Leitung,['Bayern'],Verstärkung,2037,,
+P343,M1214,Suchraum Weidhausen bei Coburg: UW-Einschleifung,Leitung,['Bayern'],Verstärkung,2037,,
+P343,M993,Marienmünster: UW-Volleinschleifung,Leitung,['Nordrhein-Westfalen'],Verstärkung,2030,,
+P343,M994,Sandershausen: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2030,,
+P343,M995,Asslar: UW-Volleinschleifung,Leitung,['Hessen'],Verstärkung,2034,,
+P343,M996,Kriegenbrunn: UW-Volleinschleifung,Leitung,['Bayern'],Verstärkung,2030,,
+P366,M969,Großkrotzenburg - Großkrotzenburg/West,Leitung,['Hessen'],Ausbau Verstärkung,2037,Großkrotzenburg,Großkrotzenburg/West
+P470,M813,Emden/Ost - Suchraum Nüttermoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Emden/Ost,Suchraum Nüttermoor
+P470,M814,Suchraum Nüttermoor - Dörpen/West,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Suchraum Nüttermoor,Dörpen/West
+P471,M815,Großkrotzenburg/West - Ostend,Leitung,['Hessen'],Ausbau,2037,Großkrotzenburg/West,Ostend
+P471,M816,Ostend - Griesheim,Leitung,['Hessen'],Ausbau,2037,Ostend,Griesheim
+P472,M817a,Schwandorf - Regensburg,Leitung,['Bayern'],Verstärkung,2030,Schwandorf,Regensburg
+P472,M817b,Schwandorf - Wenzenbach,Leitung,['Bayern'],Verstärkung,2037,Schwandorf,Wenzenbach
+P473,M818,Schwandorf - Suchraum Rettenbach,Leitung,['Bayern'],Ausbau Verstärkung,2037,Schwandorf,Suchraum Rettenbach
+P473,M819,Suchraum Rettenbach - Suchraum Sand,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Rettenbach,Suchraum Sand
+P473,M819,Suchraum Sand - Suchraum Plattling,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Sand,Suchraum Plattling
+P473,M820,Suchraum Plattling - Pleinting,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Plattling,Pleinting
+P474,M822,Suchraum Burghausen - Suchraum Simbach,Leitung,['Bayern'],Ausbau,2033,Suchraum Burghausen,Suchraum Simbach
+P475,M823,Griesheim - Schwanheim,Leitung,['Hessen'],Ausbau,2032,Griesheim,Schwanheim
+P477,M812,Landesbergen - Ohlensehlen,Leitung,['Niedersachsen'],Verstärkung,2037,Landesbergen,Ohlensehlen
+P478,M829a,Stegau - Punkt Hetlingen,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2041,Stegau,Punkt Hetlingen
+P478,M829b,Punkt Hetlingen - Punkt Lühesand,Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Verstärkung,2041,Punkt Hetlingen,Punkt Lühesand
+P478,M829b,Punkt Lühesand - Stade/West (Elbekreuzung),Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Verstärkung,2041,Punkt Lühesand,Stade/West (Elbekreuzung)
+P478,M829c,Stade/West - Suchraum Hemmoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Stade/West,Suchraum Hemmoor
+P478,M829c,Suchraum Hemmoor - Alfstedt,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Suchraum Hemmoor,Alfstedt
+P481,M830,Großkrotzenburg/West - Suchraum Markt Triefenstein,Leitung,"['Bayern', 'Hessen']",Verstärkung,2037,Großkrotzenburg/West,Suchraum Markt Triefenstein
+P481,M831,Suchraum Markt Triefenstein - Suchraum Wallmersbach,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Markt Triefenstein,Suchraum Wallmersbach
+P481,M831,Suchraum Wallmersbach - Raitersaich/West,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Wallmersbach,Raitersaich/West
+P485,M485a,Eula - Weida,Leitung,"['Sachsen', 'Thüringen']",Verstärkung,2037,Eula,Weida
+P485,M485a,Weida - Suchraum Herlasgrün,Leitung,"['Sachsen', 'Thüringen']",Verstärkung,2037,Weida,Suchraum Herlasgrün
+P485,M835,Suchraum Marktleuthen - Suchraum Hof,Leitung,"['Bayern', 'Sachsen']",Ausbau,2037,Suchraum Marktleuthen,Suchraum Hof
+P485,M835,Suchraum Hof - Suchraum Herlasgrün,Leitung,"['Bayern', 'Sachsen']",Ausbau,2037,Suchraum Hof,Suchraum Herlasgrün
+P486,M836,Großkrotzenburg/West - Frankfurt/Nord,Leitung,['Hessen'],Verstärkung,2037,Großkrotzenburg/West,Frankfurt/Nord
+P486,M837,Suchraum Frankfurt/Nord - Suchraum Bommersheim,Leitung,['Hessen'],Ausbau Verstärkung,2037,Suchraum Frankfurt/Nord,Suchraum Bommersheim
+P488,M841,Oberbachern - Neufinsing,Leitung,['Bayern'],Optimierung,2037,Oberbachern,Neufinsing
+P488,M842,Ottenhofen - Neufinsing,Leitung,['Bayern'],Optimierung,2037,Ottenhofen,Neufinsing
+P488,M843,Neufinsing - Marienberg,Leitung,['Bayern'],Verstärkung,2037,Neufinsing,Marienberg
+P489,M810,Inhausen/neu - Sengwarden,Leitung,['Niedersachsen'],Ausbau Verstärkung,2033,Inhausen/neu,Sengwarden
+P489,M811,Maade/neu - Sengwarden,Leitung,['Niedersachsen'],Verstärkung,2032,Maade/neu,Sengwarden
+P491,M902,Emden/Ost - Suchraum Emden/West (Rysum),Leitung,['Niedersachsen'],Ausbau,2034,Emden/Ost,Suchraum Emden/West (Rysum)
+P500,M737,Aschaffenburg - Urberach,Leitung,"['Bayern', 'Hessen']",Ausbau,2035,Aschaffenburg,Urberach
+P54,M81,Irsching - Zolling,Leitung,['Bayern'],Verstärkung,2032,Irsching,Zolling
+P54,M81,Zolling - Ottenhofen,Leitung,['Bayern'],Verstärkung,2032,Zolling,Ottenhofen
+P551,M844,Netzverstärkung Wahle - Klein Ilsede,Leitung,['Niedersachsen'],Verstärkung,2035,Netzverstärkung Wahle,Klein Ilsede
+P551,M844,Klein Ilsede - Mehrum/Nord,Leitung,['Niedersachsen'],Verstärkung,2035,Klein Ilsede,Mehrum/Nord
+P551,M844,Mehrum/Nord - Algermissen,Leitung,['Niedersachsen'],Verstärkung,2035,Mehrum/Nord,Algermissen
+P551,M844,Algermissen - Emmerthal,Leitung,['Niedersachsen'],Verstärkung,2035,Algermissen,Emmerthal
+P551,M991,Klein Ilsede: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2035,,
+P551,M992,Algermissen: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2035,,
+P554,M1003,Suchraum Bargum - Suchraum Tarp,Leitung,['Schleswig-Holstein'],Ausbau,2037,Suchraum Bargum,Suchraum Tarp
+P555,M1004,Hardebek - Kreis Steinburg,Leitung,['Schleswig-Holstein'],Ausbau,2037,Hardebek,Kreis Steinburg
+P71,M47,Kiel/Rönne - Suchraum Trent,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2037,Kiel/Rönne,Suchraum Trent
+P71,M47,Suchraum Trent - Göhl/West,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2037,Suchraum Trent,Göhl/West
+P203,M429,Umstrukturierung Punkt Walstedde,Leitung,['Nordrhein-Westfalen'],Verstärkung,2027,,
+P402,M602,Westerkappeln - Gersteinwerk,Leitung,['Nordrhein-Westfalen'],Ausbau,2035,Westerkappeln,Gersteinwerk
+P403,M603,Hattingen - Bezirk Ronsdorf (Wuppertal),Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2035,Hattingen,Bezirk Ronsdorf (Wuppertal)
+P408,M621,Punkt Günnigfeld - Bochum,Leitung,['Nordrhein-Westfalen'],Verstärkung,2034,Punkt Günnigfeld,Bochum
+P408,M622,Bochum - Hattingen,Leitung,['Nordrhein-Westfalen'],Verstärkung,2037,Bochum,Hattingen
+P462,M689,Netzerweiterung Siersdorf – Zukunft/Verlautenheide – Zukunft – Verlautenheide,Leitung,['Nordrhein-Westfalen'],Verstärkung,2034,,
+P464,M691,Punkt Fraulautern – Saarwellingen/Saarlouis/Dillingen (Saar) – Prims,Leitung,['Saarland'],Verstärkung,2035,,
+P501,M740,Ersatzneubau und Umbeseilung im Bereich der bestehenden Trasse Gersteinwerk – Lippe – Mengede,Leitung,['Nordrhein-Westfalen'],Verstärkung,2038,,
+P502,M741,Driesenbusch - Beeck,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2031,Driesenbusch,Beeck
+P503,M742,Niederrhein - Driesenbusch,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2037,Niederrhein,Driesenbusch
+P504,M743,Sechtem - Ließem,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2030,Sechtem,Ließem
+P504,M743,Ließem - Weissenthurm,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2030,Ließem,Weissenthurm
+P509,M784,Limburg - Oberursel (Taunus)/Bad Homburg vor der Höhe,Leitung,['Hessen'],Ausbau Verstärkung,2037,Limburg,Oberursel (Taunus)/Bad Homburg vor der Höhe
+P509,M784,Oberursel (Taunus)/Bad Homburg vor der Höhe - Eschborn,Leitung,['Hessen'],Ausbau Verstärkung,2037,Oberursel (Taunus)/Bad Homburg vor der Höhe,Eschborn
+P509,M784,Eschborn - Kriftel,Leitung,['Hessen'],Ausbau Verstärkung,2037,Eschborn,Kriftel
+P223,M224a,Sahms/Nord - Mühlenbeck,Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Verstärkung,2037,Sahms/Nord,Mühlenbeck
+P223,M224a,Mühlenbeck - Güstrow (3. und 4. System),Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Verstärkung,2037,Mühlenbeck,Güstrow (3. und 4. System)
+AMP-014,M014c,Utfort - Punkt Hüls-West,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Utfort,Punkt Hüls-West
+AMP-014,M014f,Utfort - Osterath,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Utfort,Osterath
+AMP-014,M014g,Punkt Birkenhof - Gellep,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Punkt Birkenhof,Gellep
+P305,M515,Niederstotzingen - Dellmensingen,Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2037,Niederstotzingen,Dellmensingen
+P305,M517,Suchraum Rotensohl - Niederstotzingen,Leitung,['Baden-Württemberg'],Verstärkung,2037,Suchraum Rotensohl,Niederstotzingen
+P305,M851,Goldshöfe - Suchraum Rotensohl,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2037,Goldshöfe,Suchraum Rotensohl
+DC43,DC43,Suchraum Lippborg - Klostermansfeld,Leitung,"['Hessen', 'Niedersachsen', 'Nordrhein-Westfalen', 'Sachsen-Anhalt', 'Thüringen']",Ausbau,,,
+P700,M700a,HansaLink (UK-DE Hybrid Interconnector) Phase 1,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2033,,
+TTG-P53,M350,Suchraum Ludersheim/West - Sittling,Leitung,['Bayern'],Verstärkung,2029,Suchraum Ludersheim/West,Sittling
+TTG-P53,M350,Sittling - Suchraum Rottenburg,Leitung,['Bayern'],Verstärkung,2029,Sittling,Suchraum Rottenburg
+TTG-P53,M350,Suchraum Rottenburg - Altheim,Leitung,['Bayern'],Verstärkung,2029,Suchraum Rottenburg,Altheim
+TTG-P53,M54,Raitersaich/West - Suchraum Ludersheim/West,Leitung,['Bayern'],Verstärkung,2032,Raitersaich/West,Suchraum Ludersheim/West
+50HzT-P180,M406,Marzahn - Friedrichshain,Leitung,['Berlin'],Ausbau Verstärkung,2038,Marzahn,Friedrichshain
+50HzT-P180,M406,Friedrichshain - Mitte,Leitung,['Berlin'],Ausbau Verstärkung,2038,Friedrichshain,Mitte
+50HzT-P180,M406,Mitte - Charlottenburg,Leitung,['Berlin'],Ausbau Verstärkung,2038,Mitte,Charlottenburg
+50HzT-P180,M406,Charlottenburg - Reuter,Leitung,['Berlin'],Ausbau Verstärkung,2038,Charlottenburg,Reuter
+50HzT-P180,M406,Reuter - Teufelsbruch,Leitung,['Berlin'],Ausbau Verstärkung,2038,Reuter,Teufelsbruch
+P52,M94a,Herbertingen - Grünkraut,Leitung,['Baden-Württemberg'],Verstärkung,2035,Herbertingen,Grünkraut
+P52,M94a,Grünkraut - Punkt Neuravensburg mit Abzweig Obermooweiler,Leitung,['Baden-Württemberg'],Verstärkung,2035,Grünkraut,Punkt Neuravensburg mit Abzweig Obermooweiler
+P421,M702,Einführungen UW Trossingen,Leitung,['Baden-Württemberg'],Verstärkung,2035,,
+P302,M511,Höpfingen - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2030,Höpfingen,Hüffenhardt
+DC42,DC42,Sahms/Nord - Jettingen,Leitung,"['Baden-Württemberg', 'Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein']",Ausbau,,,
+DC42,DC42plus,Sahms/Nord - Suchraum Markt Triefenstein,Leitung,"['Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein']",Ausbau,2040,Sahms/Nord,Suchraum Markt Triefenstein
+P51,M37,Großgartach - Endersbach,Leitung,['Baden-Württemberg'],Verstärkung,2031,Großgartach,Endersbach
+P490,M840,Suchraum Petersgmünd - Suchraum Weißenburg,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Petersgmünd,Suchraum Weißenburg
+P490,M840,Suchraum Weißenburg - Suchraum Nördlingen,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Weißenburg,Suchraum Nördlingen
+P490,M840,Suchraum Nördlingen - Suchraum Rotensohl,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Nördlingen,Suchraum Rotensohl
+P675,M854,Suchraum Markt Triefenstein - Höpfingen,Leitung,"['Baden-Württemberg', 'Bayern']",Ausbau,2037,Suchraum Markt Triefenstein,Höpfingen
+P675,M855,Höpfingen - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2037,Höpfingen,Hüffenhardt
+P675,M855,Hüffenhardt - Großgartach,Leitung,['Baden-Württemberg'],Verstärkung,2037,Hüffenhardt,Großgartach
+P677,M861,Neurott - Hüffenhardt (ad-hoc),Leitung,['Baden-Württemberg'],Verstärkung,2030,Neurott,Hüffenhardt (ad-hoc)
+P304,M514,Kupferzell - Goldshöfe 1 (ad-hoc),Leitung,['Baden-Württemberg'],Verstärkung,2030,Kupferzell,Goldshöfe 1 (ad-hoc)
+P304,M850,Kupferzell - Goldshöfe 2,Leitung,['Baden-Württemberg'],Verstärkung,2037,Kupferzell,Goldshöfe 2
+P303,M857,Großgartach - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2036,Großgartach,Hüffenhardt
+P113,M465,Sahms - Krümmel,Leitung,['Schleswig-Holstein'],Verstärkung,2032,Sahms,Krümmel
+P116,M206,Dollern - Bötersen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Dollern,Bötersen
+P116,M206,Bötersen - Mehringen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Bötersen,Mehringen
+P116,M206,Mehringen - Punkt Steyerberg,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Mehringen,Punkt Steyerberg
+P116,M494,Punkt Steyerberg - Ovenstädt,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Verstärkung,2033,Punkt Steyerberg,Ovenstädt
+P228,M469a,Landesbergen - Ahlten,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Landesbergen,Ahlten
+P228,M469a,Ahlten - Mehrum/Nord,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Ahlten,Mehrum/Nord
+P228,M799,Mehrum/Nord - Liedingen,Leitung,['Niedersachsen'],Ausbau Verstärkung,2032,Mehrum/Nord,Liedingen
+P231,M966,Schenklengsfeld - Suchraum Philippsthal,Leitung,['Hessen'],Ausbau,2037,Schenklengsfeld,Suchraum Philippsthal
+P231,M966,Suchraum Philippsthal - Eiterfeld,Leitung,['Hessen'],Ausbau,2037,Suchraum Philippsthal,Eiterfeld
+P27,M52a,Wehrendorf - Ohlensehlen,Leitung,['Niedersachsen'],Verstärkung,2037,Wehrendorf,Ohlensehlen
+P33,M24b,Wolmirstedt - Helmstedt/Ost,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Wolmirstedt,Helmstedt/Ost
+P33,M24b,Helmstedt/Ost - Suchraum Schöningen,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Helmstedt/Ost,Suchraum Schöningen
+P33,M24b,Suchraum Schöningen - Suchraum Liebenburg,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Suchraum Schöningen,Suchraum Liebenburg
+P33,M24b,Suchraum Liebenburg - Bleckenstedt/Süd,Leitung,"['Niedersachsen', 'Sachsen-Anhalt']",Verstärkung,2032,Suchraum Liebenburg,Bleckenstedt/Süd
+P343,M1018,Oberhaid: UW-Volleinschleifung,Leitung,['Bayern'],Verstärkung,2037,,
+P343,M1214,Suchraum Weidhausen bei Coburg: UW-Einschleifung,Leitung,['Bayern'],Verstärkung,2037,,
+P343,M993,Marienmünster: UW-Volleinschleifung,Leitung,['Nordrhein-Westfalen'],Verstärkung,2030,,
+P343,M994,Sandershausen: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2030,,
+P343,M995,Asslar: UW-Volleinschleifung,Leitung,['Hessen'],Verstärkung,2034,,
+P343,M996,Kriegenbrunn: UW-Volleinschleifung,Leitung,['Bayern'],Verstärkung,2030,,
+P366,M969,Großkrotzenburg - Großkrotzenburg/West,Leitung,['Hessen'],Ausbau Verstärkung,2037,Großkrotzenburg,Großkrotzenburg/West
+P470,M813,Emden/Ost - Suchraum Nüttermoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Emden/Ost,Suchraum Nüttermoor
+P470,M814,Suchraum Nüttermoor - Dörpen/West,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Suchraum Nüttermoor,Dörpen/West
+P471,M815,Großkrotzenburg/West - Ostend,Leitung,['Hessen'],Ausbau,2037,Großkrotzenburg/West,Ostend
+P471,M816,Ostend - Griesheim,Leitung,['Hessen'],Ausbau,2037,Ostend,Griesheim
+P472,M817a,Schwandorf - Regensburg,Leitung,['Bayern'],Verstärkung,2030,Schwandorf,Regensburg
+P472,M817b,Schwandorf - Wenzenbach,Leitung,['Bayern'],Verstärkung,2037,Schwandorf,Wenzenbach
+P473,M818,Schwandorf - Suchraum Rettenbach,Leitung,['Bayern'],Ausbau Verstärkung,2037,Schwandorf,Suchraum Rettenbach
+P473,M819,Suchraum Rettenbach - Suchraum Sand,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Rettenbach,Suchraum Sand
+P473,M819,Suchraum Sand - Suchraum Plattling,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Sand,Suchraum Plattling
+P473,M820,Suchraum Plattling - Pleinting,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Plattling,Pleinting
+P474,M822,Suchraum Burghausen - Suchraum Simbach,Leitung,['Bayern'],Ausbau,2033,Suchraum Burghausen,Suchraum Simbach
+P475,M823,Griesheim - Schwanheim,Leitung,['Hessen'],Ausbau,2032,Griesheim,Schwanheim
+P477,M812,Landesbergen - Ohlensehlen,Leitung,['Niedersachsen'],Verstärkung,2037,Landesbergen,Ohlensehlen
+P478,M829a,Stegau - Punkt Hetlingen,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2041,Stegau,Punkt Hetlingen
+P478,M829b,Punkt Hetlingen - Punkt Lühesand,Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Verstärkung,2041,Punkt Hetlingen,Punkt Lühesand
+P478,M829b,Punkt Lühesand - Stade/West (Elbekreuzung),Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Verstärkung,2041,Punkt Lühesand,Stade/West (Elbekreuzung)
+P478,M829c,Stade/West - Suchraum Hemmoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Stade/West,Suchraum Hemmoor
+P478,M829c,Suchraum Hemmoor - Alfstedt,Leitung,['Niedersachsen'],Ausbau Verstärkung,2037,Suchraum Hemmoor,Alfstedt
+P481,M830,Großkrotzenburg/West - Suchraum Markt Triefenstein,Leitung,"['Bayern', 'Hessen']",Verstärkung,2037,Großkrotzenburg/West,Suchraum Markt Triefenstein
+P481,M831,Suchraum Markt Triefenstein - Suchraum Wallmersbach,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Markt Triefenstein,Suchraum Wallmersbach
+P481,M831,Suchraum Wallmersbach - Raitersaich/West,Leitung,['Bayern'],Ausbau Verstärkung,2037,Suchraum Wallmersbach,Raitersaich/West
+P485,M485a,Eula - Weida,Leitung,"['Sachsen', 'Thüringen']",Verstärkung,2037,Eula,Weida
+P485,M485a,Weida - Suchraum Herlasgrün,Leitung,"['Sachsen', 'Thüringen']",Verstärkung,2037,Weida,Suchraum Herlasgrün
+P485,M835,Suchraum Marktleuthen - Suchraum Hof,Leitung,"['Bayern', 'Sachsen']",Ausbau,2037,Suchraum Marktleuthen,Suchraum Hof
+P485,M835,Suchraum Hof - Suchraum Herlasgrün,Leitung,"['Bayern', 'Sachsen']",Ausbau,2037,Suchraum Hof,Suchraum Herlasgrün
+P486,M836,Großkrotzenburg/West - Frankfurt/Nord,Leitung,['Hessen'],Verstärkung,2037,Großkrotzenburg/West,Frankfurt/Nord
+P486,M837,Suchraum Frankfurt/Nord - Suchraum Bommersheim,Leitung,['Hessen'],Ausbau Verstärkung,2037,Suchraum Frankfurt/Nord,Suchraum Bommersheim
+P488,M841,Oberbachern - Neufinsing,Leitung,['Bayern'],Optimierung,2037,Oberbachern,Neufinsing
+P488,M842,Ottenhofen - Neufinsing,Leitung,['Bayern'],Optimierung,2037,Ottenhofen,Neufinsing
+P488,M843,Neufinsing - Marienberg,Leitung,['Bayern'],Verstärkung,2037,Neufinsing,Marienberg
+P489,M810,Inhausen/neu - Sengwarden,Leitung,['Niedersachsen'],Ausbau Verstärkung,2033,Inhausen/neu,Sengwarden
+P489,M811,Maade/neu - Sengwarden,Leitung,['Niedersachsen'],Verstärkung,2032,Maade/neu,Sengwarden
+P491,M902,Emden/Ost - Suchraum Emden/West (Rysum),Leitung,['Niedersachsen'],Ausbau,2034,Emden/Ost,Suchraum Emden/West (Rysum)
+P500,M737,Aschaffenburg - Urberach,Leitung,"['Bayern', 'Hessen']",Ausbau,2035,Aschaffenburg,Urberach
+P54,M81,Irsching - Zolling,Leitung,['Bayern'],Verstärkung,2032,Irsching,Zolling
+P54,M81,Zolling - Ottenhofen,Leitung,['Bayern'],Verstärkung,2032,Zolling,Ottenhofen
+P551,M844,Netzverstärkung Wahle - Klein Ilsede,Leitung,['Niedersachsen'],Verstärkung,2035,Netzverstärkung Wahle,Klein Ilsede
+P551,M844,Klein Ilsede - Mehrum/Nord,Leitung,['Niedersachsen'],Verstärkung,2035,Klein Ilsede,Mehrum/Nord
+P551,M844,Mehrum/Nord - Algermissen,Leitung,['Niedersachsen'],Verstärkung,2035,Mehrum/Nord,Algermissen
+P551,M844,Algermissen - Emmerthal,Leitung,['Niedersachsen'],Verstärkung,2035,Algermissen,Emmerthal
+P551,M991,Klein Ilsede: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2035,,
+P551,M992,Algermissen: UW-Volleinschleifung,Leitung,['Niedersachsen'],Verstärkung,2035,,
+P554,M1003,Suchraum Bargum - Suchraum Tarp,Leitung,['Schleswig-Holstein'],Ausbau,2037,Suchraum Bargum,Suchraum Tarp
+P555,M1004,Hardebek - Kreis Steinburg,Leitung,['Schleswig-Holstein'],Ausbau,2037,Hardebek,Kreis Steinburg
+P71,M47,Kiel/Rönne - Suchraum Trent,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2037,Kiel/Rönne,Suchraum Trent
+P71,M47,Suchraum Trent - Göhl/West,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2037,Suchraum Trent,Göhl/West
+P203,M429,Umstrukturierung Punkt Walstedde,Leitung,['Nordrhein-Westfalen'],Verstärkung,2027,,
+P402,M602,Westerkappeln - Gersteinwerk,Leitung,['Nordrhein-Westfalen'],Ausbau,2035,Westerkappeln,Gersteinwerk
+P403,M603,Hattingen - Bezirk Ronsdorf (Wuppertal),Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2035,Hattingen,Bezirk Ronsdorf (Wuppertal)
+P408,M621,Punkt Günnigfeld - Bochum,Leitung,['Nordrhein-Westfalen'],Verstärkung,2034,Punkt Günnigfeld,Bochum
+P408,M622,Bochum - Hattingen,Leitung,['Nordrhein-Westfalen'],Verstärkung,2037,Bochum,Hattingen
+P462,M689,Netzerweiterung Siersdorf – Zukunft/Verlautenheide – Zukunft – Verlautenheide,Leitung,['Nordrhein-Westfalen'],Verstärkung,2034,,
+P464,M691,Punkt Fraulautern – Saarwellingen/Saarlouis/Dillingen (Saar) – Prims,Leitung,['Saarland'],Verstärkung,2035,,
+P501,M740,Ersatzneubau und Umbeseilung im Bereich der bestehenden Trasse Gersteinwerk – Lippe – Mengede,Leitung,['Nordrhein-Westfalen'],Verstärkung,2038,,
+P502,M741,Driesenbusch - Beeck,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2031,Driesenbusch,Beeck
+P503,M742,Niederrhein - Driesenbusch,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2037,Niederrhein,Driesenbusch
+P504,M743,Sechtem - Ließem,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2030,Sechtem,Ließem
+P504,M743,Ließem - Weissenthurm,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2030,Ließem,Weissenthurm
+P509,M784,Limburg - Oberursel (Taunus)/Bad Homburg vor der Höhe,Leitung,['Hessen'],Ausbau Verstärkung,2037,Limburg,Oberursel (Taunus)/Bad Homburg vor der Höhe
+P509,M784,Oberursel (Taunus)/Bad Homburg vor der Höhe - Eschborn,Leitung,['Hessen'],Ausbau Verstärkung,2037,Oberursel (Taunus)/Bad Homburg vor der Höhe,Eschborn
+P509,M784,Eschborn - Kriftel,Leitung,['Hessen'],Ausbau Verstärkung,2037,Eschborn,Kriftel
+P601,M903,Niederstedem - Bundesgrenze (LU),Leitung,['Rheinland-Pfalz'],Verstärkung,2037,Niederstedem,Bundesgrenze (LU)
+P602,M904,Netzverstärkung Bollenacker (Olefin) - Punkt Brühl,Leitung,['Nordrhein-Westfalen'],Verstärkung,2035,Netzverstärkung Bollenacker (Olefin),Punkt Brühl
+P606,M909,Oberottmarshausen – Buchloe/Waal,Leitung,['Bayern'],Verstärkung,2035,,
+P613,M970,Umbeseilung Polsum - Niederrhein,Leitung,['Nordrhein-Westfalen'],Verstärkung,2035,Umbeseilung Polsum,Niederrhein
+P614,M989,Umbeseilung Niederrhein - Zensenbusch,Leitung,['Nordrhein-Westfalen'],Verstärkung,2035,Umbeseilung Niederrhein,Zensenbusch
+P614,M989,Zensenbusch - Walsum,Leitung,['Nordrhein-Westfalen'],Verstärkung,2035,Zensenbusch,Walsum
+P615,M990,Umbeseilung Weißenthurm – Punkt Metternich,Leitung,['Rheinland-Pfalz'],Verstärkung,2032,,
+P701,M1101,Netzausbau Arpe - Punkt Limburg,Leitung,"['Hessen', 'Nordrhein-Westfalen']",Ausbau,2037,Netzausbau Arpe,Punkt Limburg
+P702,M1102,Zubeseilung Kriftel - Bischofsheim,Leitung,['Hessen'],Verstärkung,2037,Zubeseilung Kriftel,Bischofsheim
+P710,M1110,Netzverstärkung Buchloe/Waal – Bidingen / Bernbach – Leupolz,Leitung,['Bayern'],Verstärkung,2045,,
+P713,M1113,Netzausbau Meitingen – Suchraum Nordheim / Auchsesheim / Asbach-Bäumenheim / Mertingen,Leitung,['Bayern'],Ausbau,2037,,
+P719,M1177,Netzverstärkung Lippborg - Uentrop,Leitung,['Nordrhein-Westfalen'],Verstärkung,2037,Netzverstärkung Lippborg,Uentrop
+P719,M1179,Netzverstärkung Uentrop - Arpe,Leitung,['Nordrhein-Westfalen'],Verstärkung,2045,Netzverstärkung Uentrop,Arpe
+P720,M1157,Netzverstärkung Dauersberg - Limburg,Leitung,['Rheinland-Pfalz'],Verstärkung,2037,Netzverstärkung Dauersberg,Limburg
+P720,M1158,Netzverstärkung Limburg - Marxheim,Leitung,['Hessen'],Verstärkung,2037,Netzverstärkung Limburg,Marxheim
+P450,M678,Putlitz/Süd - Perleberg,Leitung,"['Brandenburg', 'Sachsen-Anhalt']",Verstärkung,2036,Putlitz/Süd,Perleberg
+P450,M678,Perleberg - Stendal/West,Leitung,"['Brandenburg', 'Sachsen-Anhalt']",Verstärkung,2036,Perleberg,Stendal/West
+P450,M786,Güstrow - Siedenbrünzow,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Güstrow,Siedenbrünzow
+P450,M786,Siedenbrünzow - Putlitz/Süd,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Siedenbrünzow,Putlitz/Süd
+P528,M750,Netzverstärkung Lauchstädt - Suchraum Leuna,Leitung,"['Sachsen', 'Sachsen-Anhalt']",Ausbau Verstärkung,2033,Netzverstärkung Lauchstädt,Suchraum Leuna
+P528,M750,Suchraum Leuna - Pulgar,Leitung,"['Sachsen', 'Sachsen-Anhalt']",Ausbau Verstärkung,2033,Suchraum Leuna,Pulgar
+P625,M625,Streumen - Suchraum Dresdner Norden,Leitung,['Sachsen'],Ausbau,2035,Streumen,Suchraum Dresdner Norden
+P625,M625,Suchraum Dresdner Norden - Schmölln,Leitung,['Sachsen'],Ausbau,2035,Suchraum Dresdner Norden,Schmölln
+P628,M628a,Lubmin - Iven/West,Leitung,"['Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Lubmin,Iven/West
+P628,M628a,Iven/West - Altentreptow/Nord,Leitung,"['Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Iven/West,Altentreptow/Nord
+P628,M628a,Altentreptow/Nord - Altentreptow/Süd,Leitung,"['Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Altentreptow/Nord,Altentreptow/Süd
+P628,M628a,Altentreptow/Süd - Gransee,Leitung,"['Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Altentreptow/Süd,Gransee
+P628,M628a,Gransee - Malchow,Leitung,"['Berlin', 'Brandenburg', 'Mecklenburg-Vorpommern']",Verstärkung,2037,Gransee,Malchow
+P634,M634a,Klostermansfeld - Querfurt (System 3 und 4),Leitung,['Sachsen-Anhalt'],Verstärkung,2037,Klostermansfeld,Querfurt (System 3 und 4)
+P650,M650a,Suchraum Salzwedel - Suchraum Osterburg,Leitung,['Sachsen-Anhalt'],Ausbau,2037,Suchraum Salzwedel,Suchraum Osterburg
+P654,M654a,Bertikow - Vierraden,Leitung,['Brandenburg'],Optimierung,2037,Bertikow,Vierraden
+P655,M655a,Thyrow - Suchraum Großbeeren (3. und 4. System),Leitung,['Brandenburg'],Verstärkung,2035,Thyrow,Suchraum Großbeeren (3. und 4. System)
+P656,M656a,Suchraum Ludwigslust - Suchraum Brunow,Leitung,['Mecklenburg-Vorpommern'],Ausbau,2037,Suchraum Ludwigslust,Suchraum Brunow
+P84,M367,Hamburg/Nord - Hamburg/Ost,Leitung,['Hamburg'],Ausbau Verstärkung,2032,Hamburg/Nord,Hamburg/Ost
+P84,M368mod,Hamburg/Ost - Sahms/Nord,Leitung,"['Hamburg', 'Schleswig-Holstein']",Ausbau,2031,Hamburg/Ost,Sahms/Nord
+P214,M214,Netzverstärkung Gnewitz - Suchraum Müggenhall,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2037,Netzverstärkung Gnewitz,Suchraum Müggenhall
+P214,M214,Suchraum Müggenhall - Suchraum Lüdershagen,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2037,Suchraum Müggenhall,Suchraum Lüdershagen
+P214,M214,Suchraum Lüdershagen - Suchraum Kemnitz,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2037,Suchraum Lüdershagen,Suchraum Kemnitz
+P214,M214,Suchraum Kemnitz - Stilow,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2037,Suchraum Kemnitz,Stilow
+P214,M214,Stilow - Lubmin,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2037,Stilow,Lubmin
+P252,M534a,(Marzahn -) Punkt Biesdorf/Süd - Wuhlheide,Leitung,['Berlin'],Verstärkung,2032,(Marzahn -) Punkt Biesdorf/Süd,Wuhlheide
+P359,M571,Stendal/West - Wolmirstedt,Leitung,['Sachsen-Anhalt'],Verstärkung,2035,Stendal/West,Wolmirstedt
+DC3/DC4,DC3,Brunsbüttel - Großgartach (SuedLink),Leitung,"['Baden-Württemberg', 'Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein', 'Thüringen']",Ausbau,2028,Brunsbüttel,Großgartach (SuedLink)
+DC3/DC4,DC4,Wilster/West - Bergrheinfeld/West (SuedLink),Leitung,"['Bayern', 'Hessen', 'Niedersachsen', 'Schleswig-Holstein', 'Thüringen']",Ausbau,2028,Wilster/West,Bergrheinfeld/West (SuedLink)
+50HzT-035,M50HzT-035a,Netzanschluss Wasserspeicher-Kraftwerk Leutenberg/Probstzella,Leitung,['Thüringen'],Ausbau,2034,,
+50HzT-P124,M209a,Wolmirstedt - Suchraum Stadt Schwanebeck/Gemeinde Huy,Leitung,['Sachsen-Anhalt'],Verstärkung,2027,Wolmirstedt,Suchraum Stadt Schwanebeck/Gemeinde Huy
+50HzT-P124,M209a,Suchraum Stadt Schwanebeck/Gemeinde Huy - Klostermansfeld,Leitung,['Sachsen-Anhalt'],Verstärkung,2027,Suchraum Stadt Schwanebeck/Gemeinde Huy,Klostermansfeld
+50HzT-P124,M209b,Klostermansfeld - Querfurt,Leitung,['Sachsen-Anhalt'],Verstärkung,2026,Klostermansfeld,Querfurt
+50HzT-P124,M209b,Querfurt - Lauchstädt,Leitung,['Sachsen-Anhalt'],Verstärkung,2026,Querfurt,Lauchstädt
+50HzT-P150,M352a,Querfurt - Wolkramshausen,Leitung,"['Sachsen-Anhalt', 'Thüringen']",Verstärkung,2028,Querfurt,Wolkramshausen
+50HzT-P150,M463,Wolkramshausen - Vieselbach,Leitung,['Thüringen'],Verstärkung,2028,Wolkramshausen,Vieselbach
+50HzT-P215,M454,Güstrow - Bentwisch,Leitung,['Mecklenburg-Vorpommern'],Ausbau Verstärkung,2029,Güstrow,Bentwisch
+50HzT-P215,M454,Bentwisch - Gnewitz,Leitung,['Mecklenburg-Vorpommern'],Ausbau Verstärkung,2029,Bentwisch,Gnewitz
+50HzT-P216,M455,Güstrow - Siedenbrünzow,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2031,Güstrow,Siedenbrünzow
+50HzT-P216,M455,Siedenbrünzow - Iven/West,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2031,Siedenbrünzow,Iven/West
+50HzT-P216,M523,Iven/West - Pasewalk/Nord,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern']",Ausbau Verstärkung,2028,Iven/West,Pasewalk/Nord
+50HzT-P216,M523,Pasewalk/Nord - Pasewalk,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern']",Ausbau Verstärkung,2028,Pasewalk/Nord,Pasewalk
+50HzT-P34,M22a,Perleberg - Stendal/West,Leitung,"['Brandenburg', 'Sachsen-Anhalt']",Verstärkung,2028,Perleberg,Stendal/West
+50HzT-P34,M22a,Stendal/West - Wolmirstedt,Leitung,"['Brandenburg', 'Sachsen-Anhalt']",Verstärkung,2028,Stendal/West,Wolmirstedt
+50HzT-P34,M22c,Güstrow - Parchim/Süd,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2026,Güstrow,Parchim/Süd
+50HzT-P37,M25a,Vieselbach - Landesgrenze Thüringen/Hessen,Leitung,['Thüringen'],Verstärkung,2028,Vieselbach,Landesgrenze Thüringen/Hessen
+50HzT-P531,M531a,Thyrow - Suchraum Großbeeren,Leitung,"['Berlin', 'Brandenburg']",Ausbau Verstärkung,2038,Thyrow,Suchraum Großbeeren
+50HzT-P531,M531a,Suchraum Großbeeren - Berlin/Südost,Leitung,"['Berlin', 'Brandenburg']",Ausbau Verstärkung,2038,Suchraum Großbeeren,Berlin/Südost
+50HzT-P531,M531a,Berlin/Südost - mit Abzweig Stadtgrenze Berlin,Leitung,"['Berlin', 'Brandenburg']",Ausbau Verstärkung,2038,Berlin/Südost,mit Abzweig Stadtgrenze Berlin
+50HzT-P531,M531a,mit Abzweig Stadtgrenze Berlin - Lichterfelde,Leitung,"['Berlin', 'Brandenburg']",Ausbau Verstärkung,2038,mit Abzweig Stadtgrenze Berlin,Lichterfelde
+50HzT-P531,M531a,Lichterfelde - Mitte,Leitung,"['Berlin', 'Brandenburg']",Ausbau Verstärkung,2038,Lichterfelde,Mitte
+50HzT-P531,M531b,Malchow - Suchraum Mitte/Reinickendorf,Leitung,['Berlin'],Ausbau,2038,Malchow,Suchraum Mitte/Reinickendorf
+50HzT-P531,M531b,Suchraum Mitte/Reinickendorf - Reuter,Leitung,['Berlin'],Ausbau,2038,Suchraum Mitte/Reinickendorf,Reuter
+AMP-009,M009b,Punkt Wettringen - Punkt Meppen,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2027,Punkt Wettringen,Punkt Meppen
+AMP-010,M010f,Lüstringen - Wehrendorf,Leitung,['Niedersachsen'],Verstärkung,2030,Lüstringen,Wehrendorf
+AMP-010,M010g,Lüstringen - Hesseln,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Verstärkung,2030,Lüstringen,Hesseln
+AMP-022,M022a,Kruckel - Punkt Ochsenkopf,Leitung,['Nordrhein-Westfalen'],Verstärkung,2030,Kruckel,Punkt Ochsenkopf
+AMP-022,M022b,Punkt Ochsenkopf - Dauersberg,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2030,Punkt Ochsenkopf,Dauersberg
+AMP-032,M032a,Niederrhein - Utfort,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2031,Niederrhein,Utfort
+AMP-P159,M62,Bürstadt - BASF,Leitung,"['Hessen', 'Rheinland-Pfalz']",Verstärkung,2029,Bürstadt,BASF
+AMP-P161,M91,Großkrotzenburg - Dettingen,Leitung,['Hessen'],Verstärkung,2030,Großkrotzenburg,Dettingen
+AMP-P161,M91,Dettingen - Urberach,Leitung,['Hessen'],Verstärkung,2030,Dettingen,Urberach
+AMP-P170,M380,Uchtelfangen - Ensdorf,Leitung,['Saarland'],Verstärkung,2028,Uchtelfangen,Ensdorf
+AMP-P170,M380,Ensdorf - Bundesgrenze,Leitung,['Saarland'],Verstärkung,2028,Ensdorf,Bundesgrenze
+AMP-P171,M381,Hanekenfähr – Merzen (Ad-hoc-Maßnahme),Leitung,['Niedersachsen'],Verstärkung,2028,Hanekenfähr,Merzen
+AMP-P200,M425,Punkt Blatzheim - Oberzier,Leitung,['Nordrhein-Westfalen'],Verstärkung,2028,Punkt Blatzheim,Oberzier
+AMP-P204,M430,Kühmoos - Waldshut-Tiengen,Leitung,['Baden-Württemberg'],Verstärkung,2035,Kühmoos,Waldshut-Tiengen
+AMP-P204,M430,Waldshut-Tiengen - Bundesgrenze (CH),Leitung,['Baden-Württemberg'],Verstärkung,2035,Waldshut-Tiengen,Bundesgrenze (CH)
+AMP-P206,M417-AMP,Herbertingen – Waldshut-Tiengen – Waldshut-Tiengen/ Weilheim mit Abzweig Pfullendorf und Abzweig Beuren,Leitung,['Baden-Württemberg'],Verstärkung,2032,,
+AMP-P21,M51b2,Regelzonengrenze TTG/AMP - Merzen,Leitung,['Niedersachsen'],Ausbau,2027,Regelzonengrenze TTG/AMP,Merzen
+AMP-P309,M484,Biblis/Groß-Rohrheim/Gernsheim/Biebesheim am Rhein - Bürstadt,Leitung,"['Baden-Württemberg', 'Hessen']",Verstärkung,2031,Biblis/Groß-Rohrheim/Gernsheim/Biebesheim am Rhein,Bürstadt
+AMP-P309,M484,Bürstadt - Rheinau,Leitung,"['Baden-Württemberg', 'Hessen']",Verstärkung,2031,Bürstadt,Rheinau
+AMP-P309,M484,Rheinau - Hoheneck (Ad-hoc-Maßnahme),Leitung,"['Baden-Württemberg', 'Hessen']",Verstärkung,2031,Rheinau,Hoheneck (Ad-hoc-Maßnahme)
+AMP-P310,M485,Bürstadt - Kühmoos (Ad-hoc-Maßnahme),Leitung,"['Baden-Württemberg', 'Hessen', 'Rheinland-Pfalz']",Verstärkung,2033,Bürstadt,Kühmoos (Ad-hoc-Maßnahme)
+AMP-P315,M491,Hanekenfähr - Gronau,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau Verstärkung,2034,Hanekenfähr,Gronau
+AMP-P406,M606,Aach - Bofferdange,Leitung,['Rheinland-Pfalz'],Verstärkung,2028,Aach,Bofferdange
+AMP-P408,M744,Emscherbruch - Hüllen,Leitung,['Nordrhein-Westfalen'],Verstärkung,2029,Emscherbruch,Hüllen
+AMP-P408,M744,Hüllen - Eiberg (Ad-hoc-Maßnahme),Leitung,['Nordrhein-Westfalen'],Verstärkung,2029,Hüllen,Eiberg (Ad-hoc-Maßnahme)
+AMP-P41,M57,Punkt Metternich - Niederstedem,Leitung,['Rheinland-Pfalz'],Verstärkung,2028,Punkt Metternich,Niederstedem
+AMP-P460,M687,Büscherhof - Umbeseilung und Schaltfelderweiterung,Leitung,['Nordrhein-Westfalen'],Verstärkung,2031,Büscherhof,Umbeseilung und Schaltfelderweiterung
+AMP-P47,M60,Urberach - Pfungstadt,Leitung,"['Baden-Württemberg', 'Hessen']",Ausbau Verstärkung,2031,Urberach,Pfungstadt
+AMP-P47,M60,Pfungstadt - Weinheim,Leitung,"['Baden-Württemberg', 'Hessen']",Ausbau Verstärkung,2031,Pfungstadt,Weinheim
+AMP-P505,M754,Bauler - Bundesgrenze (LU),Leitung,['Rheinland-Pfalz'],Verstärkung,2028,Bauler,Bundesgrenze (LU)
+AMP-P52,M94b-AMP,Punkt Neuravensburg – Wangen i. Allgäu/Hergensweiler/Sigmarszell – Bundesgrenze (AT),Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2035,,
+AMP-P52,M95,Punkt Wullenstetten - Punkt Niederwangen,Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2031,Punkt Wullenstetten,Punkt Niederwangen
+DC1,DC1,Emden/Ost - Osterath,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,,,
+DC2,DC2a,"Osterath – Philippsburg (Ultranet), Abschnitte Amprion",Leitung,"['Baden-Württemberg', 'Hessen', 'Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2026,Osterrath,Philippsburg
+DC2,DC2b,"Osterath – Philippsburg (Ultranet), Abschnitte TransnetBW",Leitung,['Baden-Württemberg'],Verstärkung,2026,,
+DC21/DC25,DC21b,Wilhelmshaven/Landkreis Friesland - Lippetal/Welver/Hamm,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2032,Wilhelmshaven/Landkreis Friesland,Lippetal/Welver/Hamm
+DC21/DC25,DC25,Heide/West - Polsum,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen', 'Schleswig-Holstein']",Ausbau,2033,Heide/West,Polsum
+DC31/DC32,DC31,Hochwöhrden - Mühlenbeck,Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Ausbau,2032,Hochwöhrden,Mühlenbeck
+DC31/DC32,DC32,Suchraum Pöschendorf - Mühlenbeck,Leitung,"['Mecklenburg-Vorpommern', 'Schleswig-Holstein']",Verstärkung,2034,Suchraum Pöschendorf,Mühlenbeck
+DC34/DC35,DC34,Großenmeer - Bürstadt,Leitung,"['Hessen', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2033,Großenmeer,Bürstadt
+DC34/DC35,DC35,Großenmeer - Marxheim,Leitung,"['Hessen', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2035,Großenmeer,Marxheim
+DC36,DC36,Suchraum Esens - Oberzier,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,,,
+DC44,DC44,Dauersberg - Obrigheim,Leitung,"['Baden-Württemberg', 'Hessen', 'Rheinland-Pfalz']",Ausbau,,,
+DC44,M856,Obrigheim - Hüffenhardt,Leitung,['Baden-Württemberg'],Verstärkung,2045,Obrigheim,Hüffenhardt
+DC5/DC20,DC20,Mühlenbeck - Isar,Leitung,"['Bayern', 'Brandenburg', 'Mecklenburg-Vorpommern', 'Niedersachsen', 'Sachsen', 'Sachsen-Anhalt', 'Thüringen']",Ausbau Verstärkung,2032,Mühlenbeck,Isar
+DC5/DC20,DC5,Wolmirstedt - Isar,Leitung,"['Bayern', 'Sachsen', 'Sachsen-Anhalt', 'Thüringen']",Ausbau,2027,Wolmirstedt,Isar
+NOR-10-1,M39,HGÜ-Verbindung NOR-10-1 (BalWin2),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2032,,
+NOR-11-1,M233,HGÜ-Verbindung NOR-11-1 (LanWin3),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2032,,
+NOR-11-2,M248,HGÜ-Verbindung NOR-11-2 (LanWin4),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2031,,
+NOR-12-1,M231,HGÜ-Verbindung NOR-12-1 (LanWin1),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2030,,
+NOR-12-2,M249,HGÜ-Verbindung NOR-12-2 (LanWin2),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2030,,
+NOR-12-3,M262,HGÜ-Verbindung NOR-12-3 (LanWin6),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2034,,
+NOR-12-4,M264,HGÜ-Verbindung NOR-12-4 (LanWin7),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2034,,
+NOR-13-1,M242,HGÜ-Verbindung NOR-13-1 (LanWin5),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2031,,
+NOR-13-2,M268,HGÜ-Verbindung NOR-13-2 (LanWin8),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2040,,
+NOR-14-1,M250,HGÜ-Verbindung NOR-14-1,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2037,,
+NOR-14-2,M246,HGÜ-Verbindung NOR-14-2,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2036,,
+NOR-16-1,M266,HGÜ-Verbindung NOR-16-1,Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2036,,
+NOR-16-2,M265,HGÜ-Verbindung NOR-16-2,Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2037,,
+NOR-16-3,M260,HGÜ-Verbindung NOR-16-3,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2037,,
+NOR-16-4,M257,HGÜ-Verbindung NOR-16-4,Leitung,"['AWZ/Küstenmeer Nordsee', 'Hessen', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2038,,
+NOR-17-1,M258,HGÜ-Verbindung NOR-17-1,Leitung,"['AWZ/Küstenmeer Nordsee', 'Hessen', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2039,,
+NOR-17-2,M267,HGÜ-Verbindung NOR-17-2,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2039,,
+NOR-19-1,M271,HGÜ-Verbindung NOR-19-1,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2041,,
+NOR-19-2,M247,HGÜ-Verbindung NOR-19-2,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2041,,
+NOR-3-2,M14,HGÜ-Verbindung NOR-3-2 (DolWin4),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2028,,
+NOR-3-3,M121,AC-Anschluss Fläche N-3.8,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2026,,
+NOR-3-3,M122,AC-Anschluss Fläche N-3.8,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2026,,
+NOR-3-3,M125,AC-Anschluss Fläche N-3.7,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2026,,
+NOR-5-2,M254,HGÜ-Verbindung NOR-5-2,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2040,,
+NOR-5-3,M261,HGÜ-Verbindung NOR-5-3,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2044,,
+NOR-6-3,M29,HGÜ-Verbindung NOR-6-3 (BorWin4),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2028,,
+NOR-6-4,M256,HGÜ-Verbindung NOR-6-4 (BorWin7),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen']",Ausbau,2034,,
+NOR-7-2,M32,HGÜ-Verbindung NOR-7-2 (BorWin6),Leitung,"['AWZ/Küstenmeer Nordsee', 'Schleswig-Holstein']",Ausbau,2027,,
+NOR-9-1,M243,HGÜ-Verbindung NOR-9-1 (BalWin1),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2030,,
+NOR-9-2,M236,HGÜ-Verbindung NOR-9-2 (BalWin3),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2031,,
+NOR-9-3,M234,HGÜ-Verbindung NOR-9-3 (BalWin4),Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2029,,
+NOR-9-4,M263,HGÜ-Verbindung NOR-9-4 (BalWin5),Leitung,"['AWZ/Küstenmeer Nordsee', 'Bremen', 'Niedersachsen']",Ausbau,2033,,
+OST-1-4,M73,AC-Verbindung OST-1-4,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2026,,
+OST-2-4,M74,HGÜ-Verbindung OST-2-4,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2031,,
+OST-x-1,M274,AC-Verbindung OST-x-1,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2039,,
+OST-x-2,M275,AC-Verbindung OST-x-2,Leitung,['AWZ/Küstenmeer Ostsee'],Ausbau,2039,,
+OST-x-3,M276,AC-Verbindung OST-x-3,Leitung,['AWZ/Küstenmeer Ostsee'],Ausbau,2040,,
+OST-x-4,M277,AC-Verbindung OST-x-4,Leitung,['AWZ/Küstenmeer Ostsee'],Ausbau,2040,,
+P221,M460a,DC-Verbindung Hansa PowerBridge 1,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2037,,
+P221,M461a,DC-Verbindung Hansa PowerBridge 2,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2045,,
+P230,M802,Dipperz - Suchraum Elm,Leitung,"['Bayern', 'Hessen']",Verstärkung,2045,Dipperz,Suchraum Elm
+P230,M802,Suchraum Elm - Suchraum Somborn,Leitung,"['Bayern', 'Hessen']",Verstärkung,2045,Suchraum Elm,Suchraum Somborn
+P230,M802,Suchraum Somborn - Großkrotzenburg,Leitung,"['Bayern', 'Hessen']",Verstärkung,2045,Suchraum Somborn,Großkrotzenburg
+P313,M488,Raum Dahlem – Bundesgrenze (BE),Leitung,['Nordrhein-Westfalen'],Ausbau,2038,,
+P328,M534,Fedderwarden - Großbritannien,Leitung,['Niedersachsen'],Ausbau,2028,Fedderwarden,Großbritannien
+P329,M533,Niederlangen - Großbritannien,Leitung,['Niedersachsen'],Ausbau,2032,Niederlangen,Großbritannien
+P482,M832,Suchraum Ludersheim/West - Suchraum Amberg,Leitung,['Bayern'],Ausbau Verstärkung,2045,Suchraum Ludersheim/West,Suchraum Amberg
+P482,M832,Suchraum Amberg - Schwandorf,Leitung,['Bayern'],Ausbau Verstärkung,2045,Suchraum Amberg,Schwandorf
+P50,M852,Pulverdingen - SR Hochberg,Leitung,['Baden-Württemberg'],Verstärkung,2037,Pulverdingen,SR Hochberg
+P50,M852,SR Hochberg - Oberjettingen,Leitung,['Baden-Württemberg'],Verstärkung,2037,SR Hochberg,Oberjettingen
+P50,M853,Oberjettingen - Engstlatt,Leitung,['Baden-Württemberg'],Verstärkung,2037,Oberjettingen,Engstlatt
+P540,M1000,Vieselbach – Altenfeld – Suchraum Schalkau – Landesgrenze Thüringen/Bayern (Mast 77),Leitung,['Thüringen'],Verstärkung,2045,,
+P540,M1001,Landesgrenze Thüringen/Bayern (Mast 77) - Suchraum Münnerstadt,Leitung,['Bayern'],Ausbau Verstärkung,2045,Landesgrenze Thüringen/Bayern (Mast 77),Suchraum Münnerstadt
+P540,M1001,Suchraum Münnerstadt - Suchraum Eltingshausen,Leitung,['Bayern'],Ausbau Verstärkung,2045,Suchraum Münnerstadt,Suchraum Eltingshausen
+P540,M1001,Suchraum Eltingshausen - Grafenrheinfeld,Leitung,['Bayern'],Ausbau Verstärkung,2045,Suchraum Eltingshausen,Grafenrheinfeld
+P556,M1005,Marienberg - Suchraum Traunreut,Leitung,['Bayern'],Ausbau Verstärkung,2045,Marienberg,Suchraum Traunreut
+P556,M1005,Suchraum Traunreut - Pirach,Leitung,['Bayern'],Ausbau Verstärkung,2045,Suchraum Traunreut,Pirach
+P557,M1006,Suchraum Emden/West (Rysum) - Suchraum Esens,Leitung,['Niedersachsen'],Ausbau,2041,Suchraum Emden/West (Rysum),Suchraum Esens
+P557,M1007,Suchraum Esens - Inhausen/neu,Leitung,['Niedersachsen'],Ausbau,2041,Suchraum Esens,Inhausen/neu
+P559,M1211,Würgassen - Twistetal,Leitung,"['Hessen', 'Nordrhein-Westfalen']",Ausbau Verstärkung,2045,Würgassen,Twistetal
+P560,M1212,Emmerthal - Bechterdissen,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Ausbau Verstärkung,2045,Emmerthal,Bechterdissen
+P561,M1213,Sottrum - Suchraum Weyhe,Leitung,['Niedersachsen'],Ausbau Verstärkung,2045,Sottrum,Suchraum Weyhe
+P561,M1213,Suchraum Weyhe - Schönemoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2045,Suchraum Weyhe,Schönemoor
+P605,M907,Netzverstärkung Pkt. Meckel - Aach,Leitung,['Rheinland-Pfalz'],Verstärkung,2037,Netzverstärkung Pkt. Meckel,Aach
+P605,M908,Netzausbau Aach - Ensdorf,Leitung,"['Rheinland-Pfalz', 'Saarland']",Ausbau,2037,Netzausbau Aach,Ensdorf
+P607,M910,Dellmensingen - Vöhringen,Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2037,Dellmensingen,Vöhringen
+P611,M923,Netzverstärkung Mengede - Emscherbruch,Leitung,['Nordrhein-Westfalen'],Verstärkung,2035,Netzverstärkung Mengede,Emscherbruch
+P631,M631a,Marke - Suchraum Hohenthurm,Leitung,['Sachsen-Anhalt'],Verstärkung,2045,Marke,Suchraum Hohenthurm
+P631,M631b,Suchraum Hohenthurm - Lauchstädt,Leitung,['Sachsen-Anhalt'],Verstärkung,2045,Suchraum Hohenthurm,Lauchstädt
+P635,M635a,Suchraum Grabowhöfe - Suchraum Kyritz,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen-Anhalt']",Ausbau,2045,Suchraum Grabowhöfe,Suchraum Kyritz
+P635,M635a,Suchraum Kyritz - Suchraum Jerichow,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen-Anhalt']",Ausbau,2045,Suchraum Kyritz,Suchraum Jerichow
+P635,M635a,Suchraum Jerichow - Suchraum Zerbst,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen-Anhalt']",Ausbau,2045,Suchraum Jerichow,Suchraum Zerbst
+P635,M635a,Suchraum Zerbst - Marke,Leitung,"['Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen-Anhalt']",Ausbau,2045,Suchraum Zerbst,Marke
+P636,M636a,Suchraum Delitzsch - Suchraum Taucha,Leitung,['Sachsen'],Ausbau Verstärkung,2045,Suchraum Delitzsch,Suchraum Taucha
+P636,M636a,Suchraum Taucha - Eula,Leitung,['Sachsen'],Ausbau Verstärkung,2045,Suchraum Taucha,Eula
+P640,M901a,BEI: HGÜ-Verbindung von Bornholm nach Mecklenburg-Vorpommern,Leitung,"['AWZ/Küstenmeer Ostsee', 'Mecklenburg-Vorpommern']",Ausbau,2036,,
+P642,M642,HGÜ-Verbindung Baltic-German PowerLink,Leitung,['Mecklenburg-Vorpommern'],Ausbau,2037,,
+P652,M652a,Lubmin - Suchraum Kemnitz,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2045,Lubmin,Suchraum Kemnitz
+P652,M652a,Suchraum Kemnitz - Siedenbrünzow,Leitung,['Mecklenburg-Vorpommern'],Verstärkung,2045,Suchraum Kemnitz,Siedenbrünzow
+P676,M858,Großgartach - Hoheneck,Leitung,['Baden-Württemberg'],Verstärkung,2037,Großgartach,Hoheneck
+P676,M858,Hoheneck - Suchraum Hochberg – Punkt Rommelsbach,Leitung,['Baden-Württemberg'],Verstärkung,2037,Hoheneck,Suchraum Hochberg – Punkt Rommelsbach
+P676,M859,Punkt Rommelsbach - Suchraum Unteres Echaztal/Ermstal,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2037,Punkt Rommelsbach,Suchraum Unteres Echaztal/Ermstal
+P678,M862,Jettingen - Mettlen (CH),Leitung,['Baden-Württemberg'],Ausbau,2037,Jettingen,Mettlen (CH)
+P678,M862_b,Jettingen - Mettlen (CH) (Erweiterung um 1 GW),Leitung,['Baden-Württemberg'],Ausbau,2037,Jettingen,Mettlen (CH) (Erweiterung um 1 GW)
+P683,M1200,Eichstetten - Suchraum südwestlicher LK Waldshut,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2045,Eichstetten,Suchraum südwestlicher LK Waldshut
+P683,M1200,Suchraum südwestlicher LK Waldshut - Gurtweil,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2045,Suchraum südwestlicher LK Waldshut,Gurtweil
+P683,M1200,Gurtweil - Kühmoos,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2045,Gurtweil,Kühmoos
+P704,M1104,Netzausbau Wengerohr - Bekond,Leitung,['Rheinland-Pfalz'],Ausbau,2045,Netzausbau Wengerohr,Bekond
+P705,M1105,Netzausbau Meckenheim - Dahlem/Wallenthal,Leitung,['Nordrhein-Westfalen'],Ausbau,2045,Netzausbau Meckenheim,Dahlem/Wallenthal
+P706,M1106,Netzausbau Schafberg - Kusenhorst,Leitung,['Nordrhein-Westfalen'],Ausbau,2045,Netzausbau Schafberg,Kusenhorst
+P707,M1107,Netzausbau Müschede/Wennigloh - Seckel,Leitung,['Nordrhein-Westfalen'],Ausbau,2045,Netzausbau Müschede/Wennigloh,Seckel
+P708,M1180,Netzverstärkung Gronau - Kusenhorst,Leitung,['Nordrhein-Westfalen'],Verstärkung,2045,Netzverstärkung Gronau,Kusenhorst
+P709,M1109,Netzausbau und -verstärkung Kusenhorst – Eiberg – Selbeck,Leitung,['Nordrhein-Westfalen'],Ausbau Verstärkung,2045,,
+P711,M1111a,Netzverstärkung Oberzier - Wallenthal,Leitung,['Nordrhein-Westfalen'],Verstärkung,2037,Netzverstärkung Oberzier,Wallenthal
+P711,M1111b,Netzverstärkung Wallenthal - Dahlem,Leitung,['Nordrhein-Westfalen'],Verstärkung,2037,Netzverstärkung Wallenthal,Dahlem
+P711,M1111c,Netzverstärkung Dahlem - Niederstedem,Leitung,"['Nordrhein-Westfalen', 'Rheinland-Pfalz']",Verstärkung,2037,Netzverstärkung Dahlem,Niederstedem
+P712,M1112,Netzverstärkung Uchtelfangen - Mittelbexbach,Leitung,['Saarland'],Verstärkung,2045,Netzverstärkung Uchtelfangen,Mittelbexbach
+P714,M1114a,Netzverstärkung Pkt. Zeilsheim – Kriftel – Marxheim,Leitung,['Hessen'],Verstärkung,2045,,
+P714,M1114b,Netzverstärkung Marxheim – Punkt Rüsselsheim – Bischofsheim,Leitung,['Hessen'],Verstärkung,2045,,
+P714,M1114c,Netzverstärkung Bischofsheim – Rüsselsheim – Pkt. Zeilsheim,Leitung,['Hessen'],Verstärkung,2045,,
+P714,M1114d,Netzverstärkung Bischofsheim – Pfungstadt – Ried,Leitung,['Hessen'],Verstärkung,2045,,
+P714,M1114e,Netzverstärkung Pfungstadt – Urberach,Leitung,['Hessen'],Verstärkung,2045,,
+P715,M1115,Lippe - AWZ Dänemark,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen', 'Nordrhein-Westfalen', 'Schleswig-Holstein']",Ausbau Verstärkung,2039,Lippe,AWZ Dänemark
+P716,M1159,NOR-17-1 - AWZ Norwegen,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2040,NOR-17-1,AWZ Norwegen
+P716,M1160,Suchraum Hemmoor - AWZ Norwegen,Leitung,"['AWZ/Küstenmeer Nordsee', 'Niedersachsen']",Ausbau,2040,Suchraum Hemmoor,AWZ Norwegen
+P716,M1161,NOR-16-1 - AWZ Norwegen,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2040,NOR-16-1,AWZ Norwegen
+P717,M1220,NOR-17-2 - AWZ Niederlande,Leitung,['AWZ/Küstenmeer Nordsee'],Ausbau,2040,NOR-17-2,AWZ Niederlande
+P718,M1221,Suchraum Zeilarn - Griechenland,Leitung,['Bayern'],Ausbau,2036,Suchraum Zeilarn,Griechenland
+P74,M96,Vöhringen - Punkt Bundesgrenze (AT),Leitung,['Bayern'],Verstärkung,2031,Vöhringen,Punkt Bundesgrenze (AT)
+TNG-P176,M387,Eichstetten - Bundesgrenze [FR],Leitung,['Baden-Württemberg'],Verstärkung,2030,Eichstetten,Bundesgrenze [FR]
+TNG-P206,M417-TNG,Herbertingen – Waldshut-Tiengen – Waldshut-Tiengen/ Weilheim mit Abzweig Pfullendorf und Abzweig Beuren,Leitung,['Baden-Württemberg'],Ausbau Verstärkung,2032,,
+TNG-P420,M630,Punkt Reicheneck - Punkt Rommelsbach,Leitung,['Baden-Württemberg'],Verstärkung,2027,Punkt Reicheneck,Punkt Rommelsbach
+TNG-P47,M31,Weinheim - Daxlanden,Leitung,['Baden-Württemberg'],Verstärkung,2031,Weinheim,Daxlanden
+TNG-P47,M32,Weinheim - Mannheim (G380),Leitung,['Baden-Württemberg'],Verstärkung,2031,Weinheim,Mannheim (G380)
+TNG-P47,M33,Mannheim (G380) - Altlußheim,Leitung,['Baden-Württemberg'],Verstärkung,2031,Mannheim (G380),Altlußheim
+TNG-P47,M34,Altlußheim - Daxlanden,Leitung,['Baden-Württemberg'],Verstärkung,2031,Altlußheim,Daxlanden
+TNG-P48,M38a2,Punkt Rittershausen - Kupferzell,Leitung,"['Baden-Württemberg', 'Bayern']",Verstärkung,2026,Punkt Rittershausen,Kupferzell
+TNG-P48,M39,Kupferzell - Großgartach,Leitung,['Baden-Württemberg'],Verstärkung,2026,Kupferzell,Großgartach
+TNG-P49,M41a,Daxlanden - Bühl/Kuppenheim,Leitung,['Baden-Württemberg'],Verstärkung,2030,Daxlanden,Bühl/Kuppenheim
+TNG-P49,M41a,Bühl/Kuppenheim - Weier,Leitung,['Baden-Württemberg'],Verstärkung,2030,Bühl/Kuppenheim,Weier
+TNG-P49,M41a,Weier - Eichstetten,Leitung,['Baden-Württemberg'],Verstärkung,2030,Weier,Eichstetten
+TNG-P52,M94b-TNG,Punkt Neuravensburg – Wangen i. Allgäu/Hergensweiler/Sigmarszell – Bundesgrenze (AT),Leitung,['Baden-Württemberg'],Verstärkung,2035,,
+TNG-P677,M860,Rheinau - Neurott,Leitung,['Baden-Württemberg'],Verstärkung,2037,Rheinau,Neurott
+TTG-007,M-TTG-007a,Dörpen/West - Niederrhein (Punkt Meppen),Leitung,['Niedersachsen'],Ausbau,2027,Dörpen/West,Niederrhein (Punkt Meppen)
+TTG-P112,M201,Pleinting - Bundesgrenze DE/AT,Leitung,['Bayern'],Verstärkung,2030,Pleinting,Bundesgrenze DE/AT
+TTG-P112,M212,Abzweig Pirach,Leitung,['Bayern'],Ausbau Verstärkung,2029,Pirach,Prienbach
+TTG-P113,M777,Elbe (Punkt Geesthacht) - Suchraum Melbeck,Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Ausbau Verstärkung,2032,Elbe (Punkt Geesthacht),Suchraum Melbeck
+TTG-P113,M777,Suchraum Melbeck - Stadorf/Nord,Leitung,"['Niedersachsen', 'Schleswig-Holstein']",Ausbau Verstärkung,2032,Suchraum Melbeck,Stadorf/Nord
+TTG-P113,M778,Stadorf/Nord - Wahle,Leitung,['Niedersachsen'],Verstärkung,2032,Stadorf/Nord,Wahle
+TTG-P113,M779,Sahms - Elbe (Punkt Geesthacht),Leitung,['Schleswig-Holstein'],Ausbau,2032,Sahms,Elbe (Punkt Geesthacht)
+TTG-P119,M535,Elsfleth/West - Suchraum Werderland,Leitung,"['Bremen', 'Niedersachsen']",Verstärkung,2031,Elsfleth/West,Suchraum Werderland
+TTG-P119,M535,Suchraum Werderland - Bötersen,Leitung,"['Bremen', 'Niedersachsen']",Verstärkung,2031,Suchraum Werderland,Bötersen
+TTG-P119,M90,Conneforde - Großenmeer,Leitung,['Niedersachsen'],Ausbau Verstärkung,2029,Conneforde,Großenmeer
+TTG-P119,M90,Großenmeer - Elsfleth/West,Leitung,['Niedersachsen'],Ausbau Verstärkung,2029,Großenmeer,Elsfleth/West
+TTG-P133,M253,Borken - Gießen/Nord,Leitung,['Hessen'],Verstärkung,2027,Borken,Gießen/Nord
+TTG-P135,M255,Ovenstädt - Eickum,Leitung,['Nordrhein-Westfalen'],Verstärkung,2029,Ovenstädt,Eickum
+TTG-P135,M255,Eickum - Bechterdissen,Leitung,['Nordrhein-Westfalen'],Verstärkung,2029,Eickum,Bechterdissen
+TTG-P175,M385,Sengwarden - Fedderwarden,Leitung,['Niedersachsen'],Ausbau,2027,Sengwarden,Fedderwarden
+TTG-P175,M466,Sengwarden - Sande,Leitung,['Niedersachsen'],Verstärkung,2029,Sengwarden,Sande
+TTG-P175,M466,Sande - Conneforde,Leitung,['Niedersachsen'],Verstärkung,2029,Sande,Conneforde
+TTG-P21,M51a,Conneforde - Garrel/Ost,Leitung,['Niedersachsen'],Ausbau Verstärkung,2026,Conneforde,Garrel/Ost
+TTG-P21,M51a,Garrel/Ost - Cappeln/West,Leitung,['Niedersachsen'],Ausbau Verstärkung,2026,Garrel/Ost,Cappeln/West
+TTG-P21,M51b1,Cappeln/West - Regelzonengrenze TTG/AMP,Leitung,['Niedersachsen'],Ausbau,2026,Cappeln/West,Regelzonengrenze TTG/AMP
+TTG-P211,M434,Gießen/Nord - Karben,Leitung,['Hessen'],Verstärkung,2029,Gießen/Nord,Karben
+TTG-P212,M435,Emmerthal - Marienmünster,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Verstärkung,2028,Emmerthal,Marienmünster
+TTG-P212,M435,Marienmünster - Würgassen,Leitung,"['Niedersachsen', 'Nordrhein-Westfalen']",Verstärkung,2028,Marienmünster,Würgassen
+TTG-P212,M472,Würgassen - Sandershausen,Leitung,"['Hessen', 'Nordrhein-Westfalen']",Verstärkung,2030,Würgassen,Sandershausen
+TTG-P212,M472,Sandershausen - Bergshausen,Leitung,"['Hessen', 'Nordrhein-Westfalen']",Verstärkung,2030,Sandershausen,Bergshausen
+TTG-P212,M473,Bergshausen - Borken,Leitung,['Hessen'],Verstärkung,2027,Bergshausen,Borken
+TTG-P212,M797,Landesbergen - Emmerthal,Leitung,['Niedersachsen'],Verstärkung,2030,Landesbergen,Emmerthal
+TTG-P22,M80,Elsfleth/West - Schönemoor,Leitung,['Niedersachsen'],Ausbau Verstärkung,2029,Elsfleth/West,Schönemoor
+TTG-P22,M80,Schönemoor - Ganderkesee,Leitung,['Niedersachsen'],Ausbau Verstärkung,2029,Schönemoor,Ganderkesee
+TTG-P22,M82,Conneforde - Unterweser,Leitung,['Niedersachsen'],Verstärkung,2028,Conneforde,Unterweser
+TTG-P222,M461,Oberbachern - Ottenhofen,Leitung,['Bayern'],Verstärkung,2030,Oberbachern,Ottenhofen
+TTG-P225,M464a,Altheim - Isar mit Kreuzung Adlkofen,Leitung,['Bayern'],Ausbau Verstärkung,2029,Altheim,Isar mit Kreuzung Adlkofen
+TTG-P227,M468a,Lübeck/West - Sahms,Leitung,['Schleswig-Holstein'],Ausbau,2029,Lübeck/West,Sahms
+TTG-P228,M800,Liedingen - Bleckenstedt/Süd,Leitung,['Niedersachsen'],Ausbau Verstärkung,2026,Liedingen,Bleckenstedt/Süd
+TTG-P23,M20,Dollern - Alfstedt,Leitung,"['Bremen', 'Niedersachsen']",Ausbau Verstärkung,2028,Dollern,Alfstedt
+TTG-P23,M20,Alfstedt - Neuenkirchen,Leitung,"['Bremen', 'Niedersachsen']",Ausbau Verstärkung,2028,Alfstedt,Neuenkirchen
+TTG-P23,M20,Neuenkirchen - Elsfleth/West,Leitung,"['Bremen', 'Niedersachsen']",Ausbau Verstärkung,2028,Neuenkirchen,Elsfleth/West
+TTG-P24,M72,Sottrum - Mehringen,Leitung,['Niedersachsen'],Verstärkung,2026,Sottrum,Mehringen
+TTG-P24,M73,Mehringen - Landesbergen,Leitung,['Niedersachsen'],Verstärkung,2026,Mehringen,Landesbergen
+TTG-P26,M432,Brunsbüttel - Büttel/Süd,Leitung,['Schleswig-Holstein'],Verstärkung,2031,Brunsbüttel,Büttel/Süd
+TTG-P26,M76,Büttel/Süd - Wilster/West,Leitung,['Schleswig-Holstein'],Verstärkung,2031,Büttel/Süd,Wilster/West
+TTG-P26,M89,Wilster/West - Kreis Steinburg,Leitung,['Schleswig-Holstein'],Verstärkung,2030,Wilster/West,Kreis Steinburg
+TTG-P26,M89,Kreis Steinburg - Stade/West,Leitung,['Schleswig-Holstein'],Verstärkung,2030,Kreis Steinburg,Stade/West
+TTG-P33,M24a1,Wahle - Hattorf,Leitung,['Niedersachsen'],Verstärkung,2032,Wahle,Hattorf
+TTG-P33,M24a1,Hattorf - Helmstedt/Ost,Leitung,['Niedersachsen'],Verstärkung,2032,Hattorf,Helmstedt/Ost
+TTG-P33,M24a1,Helmstedt/Ost - Landesgrenze NI/ST (Mast 6),Leitung,['Niedersachsen'],Verstärkung,2032,Helmstedt/Ost,Landesgrenze NI/ST (Mast 6)
+TTG-P37,M25b,Landesgrenze Thüringen/Hessen - Mecklar,Leitung,['Hessen'],Verstärkung,2028,Landesgrenze Thüringen/Hessen,Mecklar
+TTG-P43,M74a,Mecklar - Dipperz,Leitung,['Hessen'],Verstärkung,2029,Mecklar,Dipperz
+TTG-P43,M74b,Dipperz - Bergrheinfeld/West,Leitung,"['Bayern', 'Hessen']",Ausbau Verstärkung,2031,Dipperz,Bergrheinfeld/West
+TTG-P46,M56,Redwitz - Mechlenreuth,Leitung,['Bayern'],Verstärkung,2022,Redwitz,Mechlenreuth
+TTG-P46,M56,Mechlenreuth - Etzenricht,Leitung,['Bayern'],Verstärkung,2022,Mechlenreuth,Etzenricht
+TTG-P46,M56,Etzenricht - Schwandorf (Ostbayernring),Leitung,['Bayern'],Verstärkung,2022,Etzenricht,Schwandorf (Ostbayernring)
+TTG-P476,M824,Hochwöhrden - Suchraum Albersdorf,Leitung,['Schleswig-Holstein'],Ausbau,2032,Hochwöhrden,Suchraum Albersdorf
+TTG-P476,M824,Suchraum Albersdorf - Stegau,Leitung,['Schleswig-Holstein'],Ausbau,2032,Suchraum Albersdorf,Stegau
+TTG-P48,M38a1,Grafenrheinfeld - Punkt Rittershausen,Leitung,['Bayern'],Verstärkung,2026,Grafenrheinfeld,Punkt Rittershausen
+TTG-P480,M847,Netzverstärkung Karben - Großkrotzenburg,Leitung,['Hessen'],Verstärkung,2027,Netzverstärkung Karben,Großkrotzenburg
+TTG-P486,M837a,Volleinschleifung UW Suchraum Bommersheim und UW Suchraum Eschborn in Karben - Frankfurt/Südwest,Leitung,['Hessen'],Verstärkung,2032,Volleinschleifung UW Suchraum Bommersheim und UW Suchraum Eschborn in Karben,Frankfurt/Südwest
+TTG-P67,M102,Simbach - Matzenhof,Leitung,['Bayern'],Verstärkung,2027,Simbach,Matzenhof
+TTG-P67,M102,Matzenhof - Bundesgrenze AT,Leitung,['Bayern'],Verstärkung,2027,Matzenhof,Bundesgrenze AT
+TTG-P67,M103a,Altheim - Adlkofen,Leitung,['Bayern'],Verstärkung,2027,Altheim,Adlkofen
+TTG-P67,M103b,Adlkofen - Matzenhof,Leitung,['Bayern'],Verstärkung,2027,Adlkofen,Matzenhof
+TTG-P71,M46,Audorf/Süd - Kiel/Rönne,Leitung,['Schleswig-Holstein'],Verstärkung,2037,Audorf/Süd,Kiel/Rönne
+TTG-P72,M351,Abzweig Göhl,Leitung,['Schleswig-Holstein'],Ausbau,2027,Göhl,Siems
+TTG-P72,M49,Lübeck/West - Siems,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2027,Lübeck/West,Siems
+TTG-P72,M50,Ulzburg - Lübeck/West,Leitung,['Schleswig-Holstein'],Ausbau Verstärkung,2027,Ulzburg,Lübeck/West

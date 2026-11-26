@@ -55,3 +55,19 @@ class TransmissionProjectsConfig(BaseModel):
         "zero",
         description="Whether to set the new link capacity to the provided capacity or set it to zero.",
     )
+    connect_distance_km: float = Field(
+        10,
+        description="A project end is connected to the nearest existing bus within this distance in km; further away, a new bus is created.",
+    )
+    duplicate_distance_km: float = Field(
+        10,
+        description="A new project is a duplicate of an existing line of similar voltage (links: capacity) if the distances between their start points and between their end points combined (square root of the sum of both squared) are below this value in km.",
+    )
+    upgrade_distance_km: float = Field(
+        25,
+        description="An upgraded line replaces the nearest existing line within this distance in km (same measure as duplicate_distance_km), unless the project file names it in the column existing_line.",
+    )
+    replaced_lines: Literal["decommission", "remove"] = Field(
+        "decommission",
+        description="What happens to a line or link replaced by an upgraded line: `decommission` keeps it with a lifetime ending in the upgrade year (for multi-year runs), `remove` removes it from the network (for a single target year with only projects built by then).",
+    )

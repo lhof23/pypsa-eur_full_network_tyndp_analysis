@@ -250,9 +250,116 @@ def remove_stubs(
 
     across_borders = simplify_network["remove_stubs_across_borders"]
     matching_attrs = [] if across_borders else ["country"]
-    busmap = busmap_by_stubs(n, matching_attrs)
+
+    busmap = busmap_by_stubs(n, matching_attrs).copy()
+
+    # Build bus adjacency using all branch components (AC lines, transformers,
+    # DC links, etc.).
+    adjacency = {bus: set() for bus in n.buses.index}
+
+    for component in n.branch_components:
+        branches = n.components[component].static
+
+        for bus0, bus1 in branches[["bus0", "bus1"]].itertuples(
+            index=False, name=None
+        ):
+            if bus0 in adjacency and bus1 in adjacency:
+                adjacency[bus0].add(bus1)
+                adjacency[bus1].add(bus0)
+
+    degree = {bus: len(neighbors) for bus, neighbors in adjacency.items()}
+
+    # Identify offshore buses explicitly.
+    offshore_buses = n.buses.index[
+        n.buses["onshore_bus"].eq(0)
+    ]
+
+    protected_buses = set()
+    isolated_offshore_buses = set()
+
+    for offshore_bus in offshore_buses:
+        if degree[offshore_bus] == 0:
+            isolated_offshore_buses.add(offshore_bus)
+            continue
+
+        # Preserve the offshore bus and follow its onshore connection.
+        previous_bus = None
+        current_bus = offshore_bus
+        path = {offshore_bus}
+
+        while True:
+            neighbors = adjacency[current_bus] - (
+                {previous_bus} if previous_bus is not None else set()
+            )
+
+            # Stop if we have reached a bus with multiple connections,
+            # or if the path cannot continue.
+            if current_bus != offshore_bus and degree[current_bus] >= 2:
+                # Preserve the endpoint's immediate neighbors as well,
+                # so its onward AC line/DC link is not deleted.
+                path.update(adjacency[current_bus])
+                break
+
+            if not neighbors:
+                break
+
+            # Follow the connection along the path.
+            next_bus = next(iter(neighbors - path), None)
+
+            if next_bus is None:
+                break
+
+            path.add(next_bus)
+            previous_bus, current_bus = current_bus, next_bus
+
+        protected_buses.update(path)
+
+    # Keep protected buses mapped to themselves.
+    protected_buses = pd.Index(protected_buses)
+    busmap.loc[protected_buses] = protected_buses
+
+    # Remove offshore buses that have no branch connections.
+    busmap = busmap.drop(
+        index=pd.Index(isolated_offshore_buses),
+        errors="ignore",
+    )
+
+    logger.info(
+        "Preserving %s buses along offshore connection corridors; "
+        "removing %s isolated offshore buses.",
+        len(protected_buses),
+        len(isolated_offshore_buses),
+    )
 
     _remove_clustered_buses_and_branches(n, busmap)
+
+
+    # ---------------------------------------------------------
+    # Check for buses without any connections
+    # ---------------------------------------------------------
+    connected_buses = set()
+
+    for component in n.branch_components:
+        branches = n.components[component].static
+
+        connected_buses.update(branches["bus0"].dropna())
+        connected_buses.update(branches["bus1"].dropna())
+
+    isolated_buses = n.buses.index[
+        ~n.buses.index.isin(connected_buses)
+    ]
+
+    if len(isolated_buses) > 0:
+        logger.warning(
+            "Found %s buses without any connections after stub removal: %s",
+            len(isolated_buses),
+            isolated_buses.tolist(),
+        )
+    else:
+        logger.info(
+            "Checker passed: all buses have at least one branch connection."
+        )
+
 
     return n, busmap
 
@@ -470,7 +577,7 @@ if __name__ == "__main__":
         "symbol",
         "tags",
         "under_construction",
-        "onshore_bus",
+        # "onshore_bus", # We now update that
         "geometry",
         "underground",
         "project_status",

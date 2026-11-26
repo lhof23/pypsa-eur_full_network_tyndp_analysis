@@ -18,8 +18,23 @@ from scripts._helpers import configure_logging, set_scenario_config
 logger = logging.getLogger(__name__)
 
 
+def remove_replaced(n: pypsa.Network, component: str, adjust: pd.DataFrame) -> None:
+    """
+    Remove the lines or links replaced by an upgraded line ('<name>_upgraded'),
+    instead of marking them as decommissioned in the upgrade year.
+    """
+    replaced = adjust.index.intersection(n.df(component).index)
+    if replaced.empty:
+        return
+    logger.info(
+        f"Removing {len(replaced)} {component.lower()}s replaced by an upgrade: "
+        + ", ".join(map(str, replaced))
+    )
+    n.remove(component, replaced)
+
+
 def attach_transmission_projects(
-    n: pypsa.Network, transmission_projects: list[str]
+    n: pypsa.Network, transmission_projects: list[str], replaced_lines: str = "decommission"
 ) -> None:
     logger.info("Adding transmission projects to network.")
     for path in transmission_projects:
@@ -34,9 +49,15 @@ def attach_transmission_projects(
         elif "new_links" in path.name:
             n.add("Link", df.index, **df)
         elif "adjust_lines" in path.name:
-            n.lines.update(df)
+            if replaced_lines == "remove":
+                remove_replaced(n, "Line", df)
+            else:
+                n.lines.update(df)
         elif "adjust_links" in path.name:
-            n.links.update(df)
+            if replaced_lines == "remove":
+                remove_replaced(n, "Link", df)
+            else:
+                n.links.update(df)
 
 
 def attach_line_rating(
@@ -82,7 +103,11 @@ if __name__ == "__main__":
     n = pypsa.Network(snakemake.input.network)
 
     if params["transmission_projects"]["enable"]:
-        attach_transmission_projects(n, snakemake.input.transmission_projects)
+        attach_transmission_projects(
+            n,
+            snakemake.input.transmission_projects,
+            params["transmission_projects"].get("replaced_lines", "decommission"),
+        )
 
     if params["dlr"]["activate"]:
         rating = xr.open_dataarray(snakemake.input.dlr).to_pandas().transpose()

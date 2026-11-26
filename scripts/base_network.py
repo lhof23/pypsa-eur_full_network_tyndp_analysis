@@ -514,9 +514,9 @@ def _set_countries_and_substations(n, config, country_shapes, offshore_shapes):
     buses["substation_lv"] = (
         lv_b & onshore_b & (~buses["under_construction"]) & has_connections_b
     )
-    buses["substation_off"] = (offshore_b | (hv_b & onshore_b)) & (
-        ~buses["under_construction"]
-    )
+    buses["substation_off"] = (offshore_b | (hv_b & onshore_b)) #& (
+    #     ~buses["under_construction"]
+    # )
 
     c_nan_b = buses.country.fillna("na") == "na"
     if c_nan_b.sum() > 0:

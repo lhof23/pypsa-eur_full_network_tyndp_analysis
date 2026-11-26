@@ -481,6 +481,10 @@ transmission_projects:
   - in_permitting
   - confirmed
   new_link_capacity: zero
+  replaced_lines: decommission
+  connect_distance_km: 10
+  duplicate_distance_km: 10
+  upgrade_distance_km: 25
 
 # docs in https://pypsa-eur.readthedocs.io/en/latest/configuration.html#transformers
 transformers:

@@ -16,6 +16,10 @@ scenario:
   planning_horizons:
     - 2030
 
+electricity:
+  extendable_carriers:
+    Store: []
+
 load:
   fixed_year: 2024
 
@@ -30,10 +34,23 @@ transmission_projects:
     nep: false
     manual: false
     personally_filtered_projects : false
+    netzentwicklungsplan_2025: false
+    tyndp2024_manual: false
+    # all of the above merged without duplicates (merge_transmission_projects.py)
+    merged: true
 
   skip: []
-  status: []
-    # - under_construction
-    # - in_permitting
-    # - confirmed
-  new_link_capacity: zero
+  status:
+    - under_construction
+    - in_permitting
+    - confirmed
+    - planned_not_yet_permitted
+    - under_consideration
+  new_link_capacity: keep
+  # lines replaced by an upgrade are removed (single target year)
+  replaced_lines: remove
+  # a project end further away from an existing bus gets a new bus
+  connect_distance_km: 10
+  # duplicate test and upgrade search (km, start and end points combined)
+  duplicate_distance_km: 10
+  upgrade_distance_km: 25

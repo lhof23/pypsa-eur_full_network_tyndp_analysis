@@ -1,0 +1,1006 @@
+{
+  "same|netzentwicklungsplan_2025|new_lines|M606_Aach_Bofferdange||tyndp2024|new_lines|AC Overhead Line Aach-Bofferdange": "netzentwicklungsplan_2025|new_lines|M606_Aach_Bofferdange",
+  "same|netzentwicklungsplan_2025|new_lines|M754_Bauler_BundesgrenzeLU||tyndp2024|new_lines|Bauler - German Border": "tyndp2024|new_lines|Bauler - German Border",
+  "same|netzentwicklungsplan_2025|new_lines|M201_Pleinting_BundesgrenzeDEAT||tyndp2024|new_lines|997 Pleinting - St. Peter": "netzentwicklungsplan_2025|new_lines|M201_Pleinting_BundesgrenzeDEAT",
+  "same|netzentwicklungsplan_2025|new_links|DC2a_Osterrath_Philippsburg||tyndp2024|new_links|HVDC Line A South - Ultranet": "netzentwicklungsplan_2025|new_links|DC2a_Osterrath_Philippsburg",
+  "same|netzentwicklungsplan_2025|new_links|DC5_Wolmirstedt_Isar||tyndp2024|new_links|Wolmirstedt-Isar": "netzentwicklungsplan_2025|new_links|DC5_Wolmirstedt_Isar",
+  "same|tyndp2024_manual|new_links|Tyrrhenian link Part 2||tyndp2024|new_links|Tyrrhenian HVDC link - West": "tyndp2024_manual|new_links|Tyrrhenian link Part 2",
+  "osm|netzentwicklungsplan_2025|new_lines|M73_Ostwind3_Stilow": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M350_SuchraumLudersheimWest_Sittling": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3749846-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M350_Sittling_SuchraumRottenburg": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M511_Hoepfingen_Hueffenhardt": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3989163:c-380",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M861_Neurott_Hueffenhardtadhoc": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M514_Kupferzell_Goldshoefe1adhoc": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3694017-380",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M817a_Schwandorf_Regensburg": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3861963-220",
+        "v_nom": 220.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M743_Sechtem_Liessem": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M743_Liessem_Weissenthurm": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M209a_Wolmirstedt_SuchraumStadtSchwanebeckGemeindeHuy": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M209b_Klostermansfeld_Querfurt": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M209b_Querfurt_Lauchstaedt": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M463_Wolkramshausen_Vieselbach": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3742239-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      },
+      {
+        "existing": "relation/3742240-220",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M454_Guestrow_Bentwisch": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1000670-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/1021991-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M454_Bentwisch_Gnewitz": {
+    "answer": "k"
+  },
+  "same|netzentwicklungsplan_2025|new_links|DC3_Brunsbuettel_GrossgartachSuedLink||tyndp2024|new_links|HVDC LINE C - SUEDLINK": "netzentwicklungsplan_2025|new_links|DC3_Brunsbuettel_GrossgartachSuedLink",
+  "osm|netzentwicklungsplan_2025|new_lines|M523_IvenWest_PasewalkNord": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/167854736-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M22a_Perleberg_StendalWest": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M22a_StendalWest_Wolmirstedt": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/971780154:b-380+3",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/1173397-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      },
+      {
+        "existing": "relation/2188188-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M22c_Guestrow_ParchimSued": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/18509114-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      },
+      {
+        "existing": "relation/2237880-220",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M25a_Vieselbach_LandesgrenzeThueringenHessen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/129420-380",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M010f_Luestringen_Wehrendorf": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/37982818-220+2",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M62_Buerstadt_BASF": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1636721-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      },
+      {
+        "existing": "relation/1636726-220",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M91_Grosskrotzenburg_Dettingen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1641757-380",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M91_Dettingen_Urberach": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1641756-380",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M380_Uchtelfangen_Ensdorf": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/296529805-380+3",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M380_Ensdorf_Bundesgrenze": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/6170191-400",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/3756990-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M425_PunktBlatzheim_Oberzier": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/860159351-380+1",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M606_Aach_Bofferdange": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M744_Emscherbruch_Huellen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/105572022-380+5",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M744_Huellen_EibergAdhocMassnahme": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M630_PunktReicheneck_PunktRommelsbach": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M38a2_PunktRittershausen_Kupferzell": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/14514288-380",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M41a_BuehlKuppenheim_Weier": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M41a_Weier_Eichstetten": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/144232574-220+2",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M-TTG-007a_DoerpenWest_NiederrheinPunktMeppen": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M201_Pleinting_BundesgrenzeDEAT": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M90_Conneforde_Grossenmeer": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M90_Grossenmeer_ElsflethWest": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M253_Borken_GiessenNord": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/169116881-380+9",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M255_Ovenstaedt_Eickum": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1636863-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/1636866-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M255_Eickum_Bechterdissen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/1636864-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/1636865-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M385_Sengwarden_Fedderwarden": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M466_Sengwarden_Sande": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M466_Sande_Conneforde": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M434_GiessenNord_Karben": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/13239127-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/3885010-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M435_Emmerthal_Marienmuenster": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/148474410-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M435_Marienmuenster_Wuergassen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/290703850-380+3",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M472_Wuergassen_Sandershausen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/156960648-220+3",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M472_Sandershausen_Bergshausen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/196670169-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "way/1451337852-220",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M473_Bergshausen_Borken": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3687803:b-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M797_Landesbergen_Emmerthal": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3109630-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/67131-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M80_ElsflethWest_Schoenemoor": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/42557078-380+2",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M80_Schoenemoor_Ganderkesee": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/445559:b-380",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M82_Conneforde_Unterweser": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/157160048-220+3",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      },
+      {
+        "existing": "merged_way/157160048-380+2",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M461_Oberbachern_Ottenhofen": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_relation/69489:a-380+1",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/112804-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M800_Liedingen_BleckenstedtSued": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/1373311245-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M20_Dollern_Alfstedt": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/286703268-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M20_Alfstedt_Neuenkirchen": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M20_Neuenkirchen_ElsflethWest": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M72_Sottrum_Mehringen": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M73_Mehringen_Landesbergen": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M89_WilsterWest_KreisSteinburg": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M89_KreisSteinburg_StadeWest": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M74a_Mecklar_Dipperz": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/12819660-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/3688563-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M56_Redwitz_Mechlenreuth": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M56_Mechlenreuth_Etzenricht": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3732389-380",
+        "v_nom": 380.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M56_Etzenricht_SchwandorfOstbayernring": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M847_NetzverstaerkungKarben_Grosskrotzenburg": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/14650713:a-380",
+        "v_nom": 380.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "relation/3885011:a-380",
+        "v_nom": 380.0,
+        "num_parallel": 0.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M102_Simbach_Matzenhof": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M102_Matzenhof_BundesgrenzeAT": {
+    "answer": "k"
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M49_LuebeckWest_Siems": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_relation/3943784-220+1",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|netzentwicklungsplan_2025|new_lines|M50_Ulzburg_LuebeckWest": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Kocin-Prestice": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/4994766-400",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Viitajärvi-Pyhänselkä": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Nybro-Hemsjo": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/41182851-400",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Ekhyddan-Nybro": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/200339426-400+1",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|400 kV OHL Smardan-Gutinas": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/196723099:b-400+1",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|400 kV OHL Varna-Burgas": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|New_400 kV OHL RO-RS": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|New 330 kV OHL Vilnius-Neris": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/802302816-330",
+        "v_nom": 330.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|330 kV OHL Tartu-Valmiera": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Valmiera -Tsirguliina 330 kV": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|330 kV OHL Tartu-Balti (L300)": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Reconstruction of 330 kV OHL LE-Vilnius": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Construction of new 400kV line Dunowo-Zydowo Kierzkowo": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Construction of new 400kV line Pila Krzewina-Zydowo Kierzkowo": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Modernization of 400kV OHL  Krajnik-Morzyczyn": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Vernerov-Vitkov": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|2x400 kV OHL B.Basta-Obrenovac": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/305331747-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Muhlbach Eichstetten": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3717718-400",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Reconductoring of 220 kV OHL Urechesti (RO) -Targu Jiu Nord (RO)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/199657989-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      },
+      {
+        "existing": "way/199657976:b-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Reconductoring of 220 kV OHL Targu Jiu Nord (RO)- Paroseni (RO)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/199657976:c-220",
+        "v_nom": 220.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Reconductoring of 220 kV OHL Paroseni (RO)- Baru Mare (RO)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/311569359-220",
+        "v_nom": 220.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Reconductoring of 220 kV OHL Baru Mare (RO) -Hasdat (RO)": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|2nd circuit of 400kV OHL Nadab (RO) - Bekescsaba (HU)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/8661200-400",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|BRABO III: Liefkenshoek - Mercator": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Portile de Fier (RO) - Djerdap (RS) 2nd": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Uprate Gatica-Guenes": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Uprate Gatica-Azpeitia": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|220-kV Westtirol (AT) - Zell/Ziller (AT)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/25359794-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|OHL between the Laino and Altomonte in Calabria": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/13164351-380",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|400 kV OHL SS Subotica 3 – SS Sándorfalva": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|2x400 kV OHL SS Belgrade 50 – SS Sremska Mitrovica 2": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/5511184-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|L357 Kiisa-Paide 330 kV OHL reconstruction (EE)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/5941413-330",
+        "v_nom": 330.0,
+        "num_parallel": 3.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Estonian grid reinforcements:  L346  Paide-Sopi 330 kV OHL reconstruction": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/10460907-330",
+        "v_nom": 330.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Estonian grid reinforcements: L347 Sopi-Sindi 330 kV OHL reconstruction": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/5941415:b-330",
+        "v_nom": 330.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Estonian grid reinforcements: L506 Rakvere-Kiisa 330 kV OHL reconstruction": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/5942607-330",
+        "v_nom": 330.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Estonian grid reinforcements: L360 Püssi-Rakvere 330 kV OHL reconstruction": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/5942608-330",
+        "v_nom": 330.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Bickigen - Chippis": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/208243244-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Roost - Flebour - Border Luxemburg": {
+    "answer": "a"
+  },
+  "osm|tyndp2024|new_lines|Bauler - German Border": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/89176927-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|New  400 kV submarine cable Bolano-Annunziata": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|220-kV Hessenberg (AT) - Weißenbach (AT)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/1039142633-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|380kV Overhead line Bofferdange – Bertrange": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/33814230-220",
+        "v_nom": 380.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|Second circuit of the 400 kV OHL Sajóivánka (HU) – Rimavská Sobota (SK)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/928246346-400+2",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Resita -Timisoara to 400kV": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/101258385-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Resita - Sacalaz to 400kV ": {
+    "answer": "k"
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Sacalaz - Calea Aradului to 400kV": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/101258392-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Calea Aradului - \"\"connection point\"\" to 400kV": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/697140144-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Timisoara - \"\"connection point\"\" to 400kV": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/191187235-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|Upgrade of the existing 220kV double circuit OHL Arad -\"\"connection point\"\" to 400kV": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "merged_way/127670521-220+1",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_lines|New 330 kV OHL Bitenai - Jurbarkas": {
+    "answer": "k"
+  },
+  "osm|tyndp2024_manual|new_lines|New 330 kV OHL KHAE - Jurbarkas": {
+    "answer": "k"
+  },
+  "osm|tyndp2024_manual|new_lines|400 kV interconnection RS-BA Part 1": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/368921913-220",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_links|Second HVDC pole of the IT-ME interconnection (600 MW)": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/8185767-500-DC",
+        "p_nom": 1800.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_links|SACOI 3 Part 1": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/3391794-200-DC",
+        "p_nom": 400.0
+      }
+    ]
+  },
+  "osm|tyndp2024_manual|new_links|SACOI 3 Part 2": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "relation/9982798-200-DC",
+        "p_nom": 400.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|400 kV OHL Portile de Fier-Resita": {
+    "answer": "k"
+  },
+  "osm|tyndp2024|new_lines|Reconductoring of 220kV double circuit OHL Portile de Fier - Resita": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/209262460-220",
+        "v_nom": 220.0,
+        "num_parallel": 4.0
+      }
+    ]
+  },
+  "osm|tyndp2024|new_lines|New 400 kV OHL Nea Santa - Filippi": {
+    "answer": "u",
+    "upgrades": [
+      {
+        "existing": "way/252078731-400",
+        "v_nom": 400.0,
+        "num_parallel": 2.0
+      }
+    ]
+  }
+}

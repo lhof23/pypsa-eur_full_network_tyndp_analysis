@@ -114,6 +114,7 @@ snakemake-logger-plugin-pypsa = ">=0.1.0"
 pydeflate = ">=2.3.4"
 snakemake-logger-plugin-snkmt = "==0.1.6" # For better pypsa-app integration
 cdsapi = ">=0.7.7"
+mapbox-vector-tile = ">=2.2.0"
 
 [target.unix.dependencies]
 snakemake-executor-plugin-slurm = ">=1.9.2"

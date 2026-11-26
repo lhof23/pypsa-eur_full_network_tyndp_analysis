@@ -1,0 +1,70 @@
+reason,Investment number,Investment Name,This investment belongs to project number…,Commissioning Year,Description of the investment,"Status ID
+1 : Under Consideration,
+2 : In Planning but not permitting,
+3 : In permitting,
+4 : Under Construction
+5 : Commissioned
+6 : Completed",Is Main Investment(s),Progress of the investment since TYNDP2022,Explanation in case of delay or reclustering,Type of Element,Substation From,Substation To,Technology,Type of HVDC,Total route length (km),Nominal voltage (kV) ,Capacity of the investment (MW) ,MVA,Type of converter,Mvar,Estimated CAPEX (MEUR),Sustaining CAPEX (Meuro),Estimated OPEX (MEUR),Cost Uncertainty Range,Transient stability,Voltage stability,Frequency stability,Distance (km),Type of sensitivity,Additional information,Distance (km).1,Type of sensitivity.1,Additional information.1,Other residual impact,geometry_types,coordinates,geometry_source
+commissioning year not readable (check it; add by hand if built by the max year),1014,Greenconnector,174,02-0296,"Greenconnector is an HVDC interconnector project between Italy and Switzerland for power transport using DC cables rather than overhead lines. The route length is about 165 km. The design power is 1000 MW (1200 MW in overload condition), while the DC voltage is +/- 400 kV DC. Two cables will be installed, working with a bipolar scheme. Great part of the cables route will exploit a section of an existing oil pipeline, no longer in service since January 1997. This pipeline crosses the Italian and Switzerland border at Splgenpass and is running close by the two end stations of the Greenconnector project (Bonaduz in Graubunden Canton and Verderio Inferiore, Lecco). The cables will be pulled inside the pipeline itself, reducing the amount of civil works required before and after cable laying and therefore limiting even temporary environmental impact. For about 47 km the cables will run across the Como lake.",3,True,Delayed,Negotiations with the Swiss authorities are in progress and advancing,DCTransmissionLine,Verderio,Bonaduz,DC,Bipolar,165.0,400,1000,,VCS,,700.0,20.0,2.0,-10 / +15 %%,++,++,+ (between sync areas),"7.9
+4.4
+","HabitatsDirective
+HabitatsDirective
+","
+
+","4.7
+","IUCNKeyBiodiversityAreas
+","
+","The project avoids the dismatling of about 80 km of an existing oil pipeline no longer in use. The pipeline crosses very sensitive environmental areas (In particular the protected areas mentioned for the Residual environmental and social impacts and mountain areas). Should the pipeline be dismissed, the estimated costs add up to about 25 million euros (supporting documents are available upon request). So our project generates a positive residual impact equal to such amount.",,,
+commissioning year not readable (check it; add by hand if built by the max year),2024,Upgrade Cantegrit-Marsillon,270,00-0000,Upgrade of existing 2*225kV line Cantegrit-Marsillon to 1* 400kV,1,False,Rescheduled,,ACTransmissionLine,Cantegrit,Marsillon,AC,,80.0,400,0,,,,150.0,0.0,1.99995,10%,,,,,,,,,,,,,
+commissioning year not readable (check it; add by hand if built by the max year),1207,Upgrade Cantegrit-Saucats,276,00-0000,Upgrade of 2* 400 kV lines Cantegrit-Saucats,1,False,Rescheduled,,ACTransmissionLine,Cantegrit,Saucats,AC,,70.0,400,0,,,,150.0,0.0,1.99995,10%%,-,-,0,,,,,,,,,,
+substation not decided yet (TBD; description or online),1255,Interconnector GB-NL,260,12-2030,Multi-purpose interconnector between GB and NL also connecting GB and NL windfarms.,1,True,Investment on time,,OffshoreDCTransmissionCable,TBD,TBD,DC,,,525,1800,,VCS,,1200.0,0.0,35.004,±10%%,++,++,+ (between sync areas),,,,,,,,,,
+substation not decided yet (TBD; description or online),1980,Offshore Wind Connection Viana do Castelo,1220,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreDCTransmissionCable,tbc,tbc,AC,,,0,0,0,,,2000.0,0.0,0.0,100%,,,,,,,,,,,,,
+substation not decided yet (TBD; description or online),1989,Offshore Wind Connection Leixões,1221,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreDCTransmissionCable,tbc,tbc,AC,,,0,0,0,,,1500.0,0.0,0.0,100%,,,,,,,,,,,,,
+substation not decided yet (TBD; description or online),1998,Offshore Wind Connection Figueira da Foz (North),1222,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreDCTransmissionCable,tbc,tbc,AC,,,0,0,0,,,2000.0,0.0,0.0,100%,,,,,,,,,,,,,
+substation not decided yet (TBD; description or online),1999,Offshore Wind Connection Figueira da Foz,1223,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreDCTransmissionCable,tbc,tbc,AC,,,0,0,0,,,2000.0,0.0,0.0,100%,,,,,,,,,,,,,
+substation not decided yet (TBD; description or online),2000,Offshore Wind Connection Ericeira,1224,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreACTransmissionCable,tbc,tbc,AC,,,0,0,0,,,1000.0,0.0,0.0,100%,,,,,,,,,,,,,
+substation not decided yet (TBD; description or online),2006,Offshore Wind Connection Sines,1225,12-2030,Offshore Wind Connection (to be confirmed technical details\type of element),1,True,New Investment,,OffshoreDCTransmissionCable,tbc,tbc,AC,,,0,0,0,,,1500.0,0.0,0.0,100%,,,,,,,,,,,,,
+not on the project map (route from the TYNDP project page),1827,Upgrade of the existing 220kV double circuit OHL Arad -Timisoara - Sacalaz to 400kV,144,12-2029,"Upgrade of the existing 220 kV AC double circuit line (OHL) Arad-Timisoara/Sacalaz to 400 kV on 67 km of which: 14 km of line will be build single circuit between Sacalaz-C.Aradului-""""connection point"""", 11 km single circuit from Timisoara to """"connection point"""" and the rest 42 km of the line will be double circuit from """"connection point"""" to Arad. The investment contains  the extension of substation 400kV Arad.",3,False,Rescheduled,,ACTransmissionLine,Arad (RO),Timisoara-Sacalaz(RO),AC,,109.0,400,0,1741,,,37.73,0.48,0.25,"-5%,+5%%",,,,"17
+","HabitatsDirective
+","
+",,,,,,,
+not on the project map (route from the TYNDP project page),1795,Tyrrhenian HVDC link - East,339,12-2028,Tyrrhenian HVDC link - East,4,False,New Investment,-,OffshoreDCTransmissionCable,Montecorvino,Caracoli,DC,,424.0,500,1000,,VCS,,1800.0,0.0,3.4,0%,,,,,,,,,,,,,
+not on the project map (route from the TYNDP project page),1794,Bornholm Energy Island: BEI-DE,1106,12-2030,"DC connection from mainland Germany (area of Brünzow/Kemnitz) to Bornholm including converters in Stilow and on Bornholm, as well as AC and MTDC components on the island of Bornholm",1,True,New Investment,,OffshoreDCTransmissionCable,Stilow (DE),Bornholm Energy Island (BEI),DC,,193.0,525,2000,,VCS,,1091.0,0.0,8.728,+-20%,++,++,+ (between sync areas),,,,,,,,,,
+marked by you: several lines or unclear route (add by hand),270,Upgrade of the existing 220kV double circuit OHL Resita -Timisoara - Sacalaz to 400kV,144,12-2029,"Upgrade of an existing 220 kV AC double circuit line (OHL) between Resita - Timisoara (RO) to 400 kV double circuit line Resita-Timisoara/Sacalaz of which: 74 km from Resita to Timisoara and 92 km from Resita to Sacalaz , both overhead lines will be built on common towers up to Icloda on 58 km.",3,False,Rescheduled,,ACTransmissionLine,Resita (RO),Timisoara-Sacalaz (RO),AC,,166.0,400,0,1741,,,59.96,0.75,0.36,"-5%, +5%%",++,++,0,"17.5
+","HabitatsDirective
+","
+","0
+","None
+","
+",,MultiPolygon,"[[[[[22.029181, 45.303311], [20.997427, 45.914817], [21.355664, 45.957986], [21.357559, 45.961709], [21.402933, 46.175466], [21.338443, 45.753794], [21.977216, 45.345351], [21.977216, 45.345351], [22.029181, 45.303311]]]]]",corridor
+marked by you: several lines or unclear route (add by hand),1634,New 330 kV OHL Kruonio HAE - Bitenai,170,10-2025,"New 330 kV OHL Kruonio HAE - Bitenai. One part of the new line will be constructed as second circuit on existing 330 kV OHL Bitenai-Jurbarkas (39 km), one part will be new line (63 km), and as third part of new line will be used part of exicting 330 kV OHL Kruonio HAE - Sovietsk (Kruonio HAE - Sovietsk will be disconnected until end of 2025).",4,False,Investment on time,,ACTransmissionLine,KHAE,Bitenai,AC,,211.0,330,0,789,,,46.38,0.0,0.46,"+5%, - 5%%",++,++,0,,,,,,,,LineString,"[[[22.247314, 55.09723], [22.906494, 55.072078], [22.972412, 54.699234], [22.82959, 54.501948]]]",line
+marked by you: several lines or unclear route (add by hand),1659,New 330 kV OHL Darbenai-Bitenai,170,07-2025,"New 330 kV OHL Darbenai-Bitenai. One part of the new line will be constructed as second circuit on existing 330 kV OHL Grobine-Klaipeda (45,5 km), second part will be new line (12,1 km), third part will be constructed as second circuit on existing 330 kV OHL Klaipeda-Sysa-Bitenai (79,5 km).",4,False,Investment on time,,ACTransmissionLine,Darbenai,Bitenai,AC,,137.0,330,0,943,,,66.97,0.0,0.67,"+5%, -5%%",++,++,0,"10.38
+","OtherNatureProtectionAreasUnderNationalLaw
+","
+",,,,,LineString,"[[[21.299744, 56.029957], [21.288757, 55.851524], [21.349182, 55.811417], [21.409607, 55.591643], [21.574402, 55.520183], [21.629333, 55.351897], [21.893005, 55.264355], [21.947937, 55.154656], [22.07428, 55.079258]]]",line
+marked by you: several lines or unclear route (add by hand),627,400 kV interconnection RS-BA,227,09-2027,"Description of broader context - New double circuit 400 kV OHL connecting existing substation Pljevlja (ME) and substation Bajina Basta (RS) and new double circuit 400kV OHL connecting existing substation Visegrad (BA) and substation Bajina Basta (RS). In the first phase one 400 kV circuit would be equiped. In the second phase New SS Bistrica (RS) would be connected to the exisitng double circuit 400 kV OHL between SS Bajina Basta (RS), SS Visegrad (BA) and SS Pljevlja (ME). Part of regional transmission corridor northeast-southwest.",3,True,Delayed,Updated information regarding the scope of works and investments that will be necessary in order to complete this project.,ACTransmissionLine,SS Bajina Basta,SS Visegrad,AC,,45.2,400,0,1330,,,19.3,0.0,0.19,5%,++,++,0,"17
+","OtherNatureProtectionAreasUnderNationalLaw
+","
+","1
+","MarinStrategyFrameworkDirective
+","
+",,LineString,"[[[19.500856, 43.945323], [19.54969, 43.92225], [19.551215, 43.844165], [19.514589, 43.834259], [19.499332, 43.803433], [19.497807, 43.756058], [19.471866, 43.74724], [19.389468, 43.725192]]]",line
+marked by you: several lines or unclear route (add by hand),630,400 kV interconnection RS-ME,227,09-2027,"Description of broader context - New double circuit 400kV OHL connecting existing substation Pljevlja (ME) and substation Bajina Basta (RS) and new double circuit 400kV OHL connecting existing substation Visegrad (BA) and substation Bajina Basta (RS). In the first phase one 400 kV circuit would be equiped. In the second phase New SS Bistrica (RS) would be connected to the exisitng double circuit 400 kV OHL between SS Bajina Basta (RS), SS Visegrad (BA) and SS Pljevlja (ME). Part of regional transmission corridor northeast-southwest.",3,True,Delayed,Updated information regarding the scope of works and investments that will be necessary in order to complete this project.,ACTransmissionLine,SS Bajina Basta,SS Pljevlja,AC,,98.4,400,0,1330,,,41.9,0.0,0.42,5%,++,++,0,"17
+","OtherNatureProtectionAreasUnderNationalLaw
+","
+","1
+","MarinStrategyFrameworkDirective
+","
+",,LineString,"[[[19.500705, 43.945995], [19.554112, 43.922923], [19.549525, 43.842639], [19.514438, 43.830535], [19.496118, 43.803007], [19.497656, 43.755632], [19.559262, 43.710174], [19.562311, 43.56883], [19.531796, 43.431581], [19.383398, 43.408001], [19.316272, 43.319263]]]",line
+marked by you: several lines or unclear route (add by hand),1212,New axis Ejea-Aragon region 400 kV,270,09-2030,New AC line (double circuit 400kV) between Ejea and Aragon region where the converter station is located,2,False,Investment on time,,ACTransmissionLine,Ejea de los Caballeros,Aragon region,AC,,110.0,400,0,,,,62.0,0.0,0.899992,10%%,++,++,0,,,,,,,,MultiPolygon,"[[[[[-1.659775, 41.937913], [-1.61705, 42.209745], [-0.85411, 42.592845], [-0.518417, 42.588351], [-0.457382, 42.318151], [-0.469589, 42.214265], [-1.159286, 41.906124], [-1.659775, 41.937913]]]]]",corridor
+marked by you: several lines or unclear route (add by hand),1458,SACOI 3,299,12-2027,"New HVDC triterminal link between Italy mainland, Corsica and Sardinia replacing existing link SACOI 2",4,True,Investment on time,,DCTransmissionLine,Codrongianos - Lucciana,Suvereto ,DC,Bipolar,410.0,200,400,,VCS,,1820.0,0.0,13.1,10%,++,++,+ (between sync areas),"0
+","Other
+","-
+","3
+","Other
+","-
+",-,LineString,"[[[9.223462, 41.136469], [9.118872, 41.450879], [9.359472, 42.732004], [10.635974, 43.038623]]]",line
+marked by you: several lines or unclear route (add by hand),1473,Isar/Altheim/Ottenhofen - St. Peter,313,12-2027,"New 380kV double circuit OHL Isar/Altheim/Ottenhofen - St. Peter including new 380kV switchgears Altheim, Pirach, Simbach and St. Peter.",3,True,Delayed,Delay due to complex and long permitting process,ACTransmissionLine,Isar/Altheim/Ottenhofen (DE),St. Peter (AT),AC,,90.0,380,0,4988,,,619.0,0.0,5.0,10%,,,,"4
+","OtherNatureProtectionAreasUnderNationalLaw
+","
+",,,,,LineString,"[[[13.081669, 48.255972], [13.081856, 48.263993], [13.079359, 48.265489], [13.072097, 48.263289], [13.06263, 48.268252], [13.051689, 48.271072], [12.935789, 48.329965], [12.787533, 48.392168], [12.628587, 48.200622], [12.78753, 48.392185], [12.787749, 48.392465], [12.173794, 48.637415]]]",line

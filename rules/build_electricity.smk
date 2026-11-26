@@ -513,6 +513,7 @@ rule build_transmission_projects:
         base_network=resources("networks/base.nc"),
         offshore_shapes=resources("offshore_shapes.geojson"),
         europe_shape=resources("europe_shape.geojson"),
+        country_shapes=resources("country_shapes.geojson"),
         transmission_projects=lambda w: [
             "data/transmission_projects/" + name
             for name, include in config_provider("transmission_projects", "include")(
@@ -661,11 +662,27 @@ rule process_cost_data:
         scripts("process_cost_data.py")
 
 
-rule simplify_network:
+rule rebuild_offshore_regions:
     input:
         network=resources("networks/base_extended.nc"),
+        offshore_shapes=resources("offshore_shapes.geojson"),
+        country_shapes=resources("country_shapes.geojson"),
+    output:
+        network=resources("networks/base_extended_offshore.nc"),
+        regions_offshore=resources("regions_offshore_extended.geojson"),
+    params:
+        countries=config_provider("countries"),
+    message:
+        "Rebuilding offshore regions for extended network"
+    script:
+        scripts("rebuild_offshore_regions.py")
+
+
+rule simplify_network:
+    input:
+        network=resources("networks/base_extended_offshore.nc"),
         regions_onshore=resources("regions_onshore.geojson"),
-        regions_offshore=resources("regions_offshore.geojson"),
+        regions_offshore=resources("regions_offshore_extended.geojson"),
         admin_shapes=resources("admin_shapes.geojson"),
     output:
         network=resources("networks/base_s.nc"),
