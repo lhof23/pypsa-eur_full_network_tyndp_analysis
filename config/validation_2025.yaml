@@ -1,0 +1,59 @@
+# Network for the 2025 redispatch validation: the PyPSA-Eur OSM grid as it is,
+# WITHOUT any TYNDP / NEP / manual transmission projects.
+# Same settings as my_config.yaml otherwise, so the two networks differ only in
+# the projects. Separate run name, so resources/my_run/ is not touched.
+#
+# Run (from the VPL repository root):
+#   uv run python scripts/reproduce_pypsa_eur_network.py --config validation_2025.yaml
+
+run:
+  name: validation_2025
+
+# Weather year 2025: renewable profiles, hydro inflow and snapshots of 2025
+snapshots:
+  start: "2025-01-01"
+  end: "2026-01-01"
+  inclusive: left
+
+scenario:
+  clusters:
+    - all
+  opts:
+    - ""
+  sector_opts:
+    - ""
+  # kept as in my_config.yaml (only affects naming / cost-data selection,
+  # not the grid topology)
+  planning_horizons:
+    - 2030
+
+electricity:
+  extendable_carriers:
+    Store: []
+
+# load of 2025 itself (ENTSO-E data in PyPSA-Eur's archive of 2026-02-02, GB
+# from NESO). The synthetic load that fills missing countries ends in 2023, so
+# it is switched off; the few 2025 gaps are closed by interpolation, the 1-week
+# copy (fill_gaps) and the script's own templates (AL, BA, MK, XK).
+load:
+  fixed_year: false
+  supplement_synthetic: false
+
+# pre-built cutout from the PyPSA-Eur archive (data.pypsa.org, v1.0, ~6.7 GB),
+# downloaded on the first run by retrieve_cutout into data/cutout/archive/v1.0/
+atlite:
+  default_cutout: "europe-2025-sarah3-era5"
+
+transmission_projects:
+  # no projects at all: build_transmission_projects is not run and
+  # add_transmission_projects_and_dlr only copies base.nc to base_extended.nc
+  enable: false
+  include:
+    tyndp2020: false
+    tyndp2024: false
+    nep: false
+    manual: false
+    personally_filtered_projects: false
+    netzentwicklungsplan_2025: false
+    tyndp2024_manual: false
+    merged: false

@@ -229,6 +229,13 @@ def main():
     # Load both networks so that we can identify the newly added buses.
     n = pypsa.Network(snakemake.input.network)
 
+    # onshore_bus is set to 1.0 / 0.0 below. base_network.py writes it as bool;
+    # with transmission projects it becomes float (NaN for the new buses), without
+    # projects it stays bool and the mixed bool/float column cannot be written
+    # to NetCDF. Use float (1.0 onshore, 0.0 offshore) in both cases.
+    if "onshore_bus" in n.buses.columns:
+        n.buses["onshore_bus"] = n.buses["onshore_bus"].astype(float)
+
     offshore_shapes_gdf = gpd.read_file(snakemake.input.offshore_shapes)
     offshore_shapes = (
         offshore_shapes_gdf

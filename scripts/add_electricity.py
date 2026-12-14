@@ -683,8 +683,15 @@ def attach_conventional_generators(
                     df.columns = df.columns.astype(int)
                     year = n.snapshots[0].year
                     values = df[year]
-                except (ValueError, TypeError):
+                # KeyError: the snapshot year is not in the file (e.g. 2025 in
+                # nuclear_p_max_pu.csv, which ends in 2024)
+                except (ValueError, TypeError, KeyError):
                     values = df.iloc[:, -1]  # take last column if year selection fails
+                    logger.warning(
+                        f"conventional {carrier} {attr}: year {n.snapshots[0].year} not in "
+                        f"{conventional_inputs[f'conventional_{carrier}_{attr}']}, "
+                        f"using column {df.columns[-1]}."
+                    )
                 bus_values = n.buses.country.map(values)
                 n.generators.update(
                     {attr: n.generators.loc[idx].bus.map(bus_values).dropna()}
